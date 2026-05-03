@@ -1,8 +1,8 @@
 ## Ayudantech Pitch
 
-- Problema: La friccion de Web3 aleja al 99% de los trabajadores tecnicos que necesitan pagos seguros.
-- Tesis: Ayudantech es la puerta de entrada a Solana mediante login social y pagos invisibles.
-- Diferenciador: No somos un escrow mas; somos una red de confianza donde la calidad se premia.
-- Moat (Foso): Sistema de reputacion portable y fondo de recompensas comunitario.
-- Monetizacion: Comision por exito, redistribuida entre los mejores tecnicos para asegurar la retencion.
-- Por que Solana: Velocidad para micropagos instantaneos y finalidad para la autoliberacion de fondos.
+- Problem: Web3 friction keeps most technical workers away from secure digital payments.
+- Thesis: Ayudantech is an onramp to Solana through social login and invisible payment UX.
+- Differentiator: We are not just another escrow app; we are a trust network where quality is continuously rewarded.
+- Moat: Portable operational reputation plus a community excellence reward pool.
+- Monetization: Success-based commission, with part of the fee redistributed to top-performing technicians to improve retention and quality.
+- Why Solana: Fast, low-cost settlement and reliable finality for programmable, non-custodial release flows.

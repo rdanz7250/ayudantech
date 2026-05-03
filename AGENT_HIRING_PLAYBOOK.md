@@ -34,7 +34,7 @@ It is:
 ## Agent -> Human Hiring Flow
 
 1. Agent creates job request
-   - Service type: Diagnostico / Mantenimiento / Reparacion
+   - Service type: Diagnostics / Maintenance / Repair
    - Scope, urgency, and constraints
    - Maximum budget and quality threshold
 
@@ -49,9 +49,9 @@ It is:
 
 4. Job execution
    - Escrow status progression:
-     - FONDOS EN RESGUARDO
-     - TRABAJO EN PROCESO
-     - PAGO LIBERADO
+     - FUNDS SECURED
+     - WORK IN PROGRESS
+     - PAYMENT RELEASED
 
 5. Settlement
    - Client can release payment when work is completed
@@ -59,7 +59,7 @@ It is:
 
 6. Reputation and community economics
    - Completed work updates operational progress
-   - "Club de los 10" progress drives excellence eligibility
+   - "Club of 10" progress drives excellence eligibility
    - Contribution to community pool is shown transparently
 
 ---
@@ -75,10 +75,13 @@ It is:
 - All critical state transitions are visible and auditable on-chain.
 
 Verification model:
-- `verification_method = ClienteFirma` for direct human-requested jobs.
-- `verification_method = ClienteOOraculo` for agent-originated jobs.
+- `verification_method = ClienteFirma` for direct human-requested jobs (client signature path).
+- `verification_method = ClienteOOraculo` for agent-originated jobs (client or oracle path).
 - `verification_method = OraculoIA` once oracle validation is used to release funds.
 - Autonomous jobs also enforce `max_allowance` caps per service.
+
+Note:
+- Some method and field names remain in Spanish because they must match on-chain program and IDL identifiers exactly.
 
 ---
 
@@ -90,7 +93,7 @@ Current UX signals:
 - jobs completed counter,
 - confidence score,
 - community excellence badge,
-- Club de los 10 monthly progress.
+- Club of 10 monthly progress.
 
 Eligibility concept:
 - >10 completed monthly jobs + high score qualifies technician for community pool distribution.
@@ -113,14 +116,14 @@ Intended effects:
 Keep these messages consistent across surfaces:
 
 - Onboarding:
-  - "No necesitas wallet. Entra con tu correo y nosotros nos encargamos del resto."
+  - "You do not need a wallet. Sign in with your email and we handle the rest."
 - Escrow safety:
-  - "Fondos protegidos. Autoliberacion en 48h tras completar el trabajo si no hay disputa."
+  - "Funds protected. Auto-release in 48h after completion if there is no dispute."
 - Non-custodial transparency:
-  - "Ver fondos asegurados en la blockchain (No-Custodio)"
+  - "Verify secured funds on-chain (Non-Custodial)"
 - Community progression:
-  - "Realiza X trabajos mas para calificar al Fondo de Excelencia este mes."
-  - "Nivel Experto alcanzado. Estas participando en el reparto del pool comunitario."
+  - "Complete X more jobs to qualify for the Excellence Pool this month."
+  - "Expert Level unlocked. You are participating in this month’s community pool distribution."
 
 ---
 
@@ -186,7 +189,7 @@ Operational notes:
   - (a) client signature, or
   - (b) oracle validation signer (simulating AI verification from photo/sensor evidence).
 
-## Resolucion de Disputas Automatica
+## Automatic Dispute Resolution
 
 When a dispute is opened:
 - `iniciar_disputa` / `raise_dispute` moves the service to `UNDER_REVIEW`.
@@ -209,9 +212,9 @@ Operational policy recommendation:
 1. Login with social auth (no wallet setup required by user).
 2. Show technician profile with specialization and trust signals.
 3. Create a service with variable pricing from catalog.
-4. Show PDA escrow and explorer link ("No-Custodio").
+4. Show PDA escrow and explorer link ("Non-Custodial").
 5. Walk through state transitions and auto-release rule.
-6. End with Club de los 10 and community pool narrative.
+6. End with Club of 10 and community pool narrative.
 
 ---
 

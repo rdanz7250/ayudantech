@@ -1,126 +1,126 @@
 # JUDGES STRATEGY - AYUDANTECH (COLOSSEUM 2026)
 
-## Tesis en una frase
+## One-Sentence Thesis
 
-Ayudantech convierte pagos de servicios tecnicos en una experiencia Web2 (tarjeta/Apple Pay/Google Pay), mientras Solana opera por debajo como motor no-custodio de escrow, coordinacion agente-humano y reputacion operativa.
+Ayudantech turns technical-service payments into a Web2-like experience (credit card / Apple Pay / Google Pay), while Solana runs underneath as a non-custodial engine for escrow, agent-human coordination, and operational reputation.
 
-## Pitch de 30 segundos
+## 30-Second Pitch
 
-- El usuario paga como siempre (tarjeta o wallet), sin friccion cripto.
-- El pago se convierte a USDC y se bloquea en escrow no-custodio.
-- Un humano ejecuta el trabajo y un agente puede orquestar demanda/oferta (OPOA).
-- Al finalizar, el contrato libera fondos con reglas transparentes y auditable on-chain.
-- La app se siente Web2; la seguridad y settlement son 100% Solana.
+- Users pay the way they already do (card or wallet), with zero crypto friction.
+- The payment is converted to USDC and locked in a non-custodial escrow.
+- A human executes the work while an AI agent can orchestrate supply and demand (OPOA).
+- When the service is completed, the contract releases funds using transparent, auditable on-chain rules.
+- The app feels like premium Web2, while security and settlement rails are 100% Solana.
 
-## Por que esto importa ahora (2026)
+## Why This Matters Now (2026)
 
-- Stablecoins + UX invisible son una narrativa dominante de adopcion.
-- El mercado valida pagos programables, pero faltan verticales con ejecucion real de trabajo humano.
-- Ayudantech ocupa ese hueco: "agentic commerce" aplicado a servicios tecnicos del mundo real.
+- Stablecoins plus invisible UX are a dominant adoption narrative.
+- The market validates programmable payments, but still lacks verticals with real-world human service execution.
+- Ayudantech fills that gap: agentic commerce applied to technical field services.
 
-## Diferenciadores competitivos
+## Core Differentiators
 
-- Onboarding invisible: no exige que el tecnico sea crypto-native.
-- Escrow no-custodio verificable: seguridad sin custodiar fondos del usuario.
-- OPOA: agentes de IA pueden contratar humanos con reglas claras y manual SDK.
-- Economia comunitaria: 3% de comision con incentivos ligados a rendimiento real.
-- UI en USD/USDC: elimina friccion cognitiva para clientes y tecnicos.
+- Invisible onboarding: no requirement for technicians to be crypto-native.
+- Verifiable non-custodial escrow: security without platform fund custody.
+- OPOA: AI agents can hire humans under explicit rules and SDK guidance.
+- Community economics: 3% commission with incentives tied to real performance.
+- USD/USDC-first UI: removes cognitive friction for both clients and technicians.
 
-## Mecanica economica (simple para jurado)
+## Economic Model (Judge-Friendly)
 
-- 97% para el tecnico.
-- 1% para sostenibilidad de plataforma.
-- 2% para Fondo de Excelencia Comunitario.
-- Umbral de calidad: "Club de los 10" para calificar al reparto.
+- 97% goes to the technician.
+- 1% goes to platform sustainability.
+- 2% goes to the Community Excellence Pool.
+- Quality threshold: "Club of 10" eligibility for pool participation.
 
-## Respuestas listas para preguntas dificiles
+## Ready Answers For Tough Questions
 
-### Riesgo de cumplimiento (compliance)
+### Compliance Risk
 
-"Usamos partners regulados (Stripe/MoonPay) para el onramp, delegando el KYC a proveedores lideres mientras nosotros nos enfocamos en el settlement no-custodio."
+"We use regulated partners (Stripe/MoonPay) for onramp, delegating KYC to top providers while we focus on non-custodial settlement."
 
-### Defensa del 2%
+### The 2% Defense
 
-"Es un sistema de prueba de reputacion; el fondo no es un regalo, es un dividendo por excelencia operativa."
+"It is a reputation-proof system; the pool is not a giveaway, it is a dividend for operational excellence."
 
-### Por que no solo una app de escrow
+### Why This Is Not Just Another Escrow App
 
-- Porque no vendemos solo custodia de pago: vendemos coordinacion operativa confiable.
-- El valor es la orquestacion completa: onboarding Web2 + reputacion + ejecucion + settlement programable.
+- We are not selling payment custody only; we are selling trustworthy operational coordination.
+- The value is end-to-end orchestration: Web2 onboarding + reputation + execution + programmable settlement.
 
-### Que evita que un competidor copie rapido
+### What Prevents Fast Copycats
 
-- El contrato se copia; la red de reputacion y el loop de excelencia no.
-- Cada trabajo completado fortalece retencion y calidad del lado de oferta.
-- Integracion de demanda agentica + ejecucion humana crea ventaja acumulativa.
+- Smart contracts can be copied; the reputation graph and excellence loop cannot.
+- Every completed job improves retention and supply-side quality.
+- Agent demand + human execution creates cumulative defensibility.
 
-## Guion demo (2 minutos)
+## 2-Minute Demo Script
 
-1. Cliente inicia sesion sin friccion y selecciona tecnico.
-2. Elige "Pagar con Tarjeta / Apple Pay / Google Pay".
-3. Mostrar mensaje: conversion automatica a USDC + escrow no-custodio.
-4. Enseñar estado on-chain y link de verificacion en explorer.
-5. Mostrar "Contratado por: Agente IA o Cliente Humano" + badge OPOA.
-6. Liberar pago y mostrar split economico + progreso Club de los 10.
+1. Client signs in with minimal friction and selects a technician.
+2. Client chooses "Pay with Credit Card / Apple Pay / Google Pay."
+3. Show message: automatic USDC conversion + non-custodial escrow.
+4. Show on-chain service state and explorer verification link.
+5. Show "Hired by: AI Agent or Human Client" + OPOA badge.
+6. Release payment and show economic split + Club of 10 progression.
 
-## 10 preguntas duras (y respuesta corta)
+## 10 Hard Questions (Short Answers)
 
-1) **"¿No es esto solo otro escrow en Solana?"**  
-No. El escrow es una capa; nuestro producto es orquestacion completa: onboarding Web2, coordinacion agente-humano, reputacion operativa y settlement no-custodio.
+1) **"Is this just another escrow app on Solana?"**  
+No. Escrow is one layer; the product is full orchestration: Web2 onboarding, agent-human coordination, operational reputation, and non-custodial settlement.
 
-2) **"¿Como manejan cumplimiento y KYC?"**  
-Usamos partners regulados (Stripe/MoonPay) para el onramp, delegando KYC/AML a proveedores lideres. Nosotros nos enfocamos en reglas de settlement no-custodio.
+2) **"How do you handle compliance and KYC?"**  
+We use regulated partners (Stripe/MoonPay) for onramp and delegate KYC/AML to those providers. We focus on non-custodial settlement rules.
 
-3) **"¿Que impide que un agente gaste de mas?"**  
-El contrato aplica `max_allowance` para contrataciones automaticas y solo libera bajo metodos de verificacion definidos.
+3) **"What prevents an AI agent from overspending?"**  
+The contract enforces `max_allowance` for autonomous hiring, and payout release is restricted to approved verification paths.
 
-4) **"¿Que pasa si el trabajo sale mal?"**  
-Se inicia disputa y el servicio pasa a `UNDER_REVIEW`. Se bloquea la autoliberacion hasta resolucion.
+4) **"What happens if the service quality is bad?"**  
+A dispute is initiated, the service moves to `UNDER_REVIEW`, and auto-release is blocked until resolution.
 
-5) **"¿Por que cobrar 3%?"**  
-Porque sostiene red y calidad: 1% operacion de plataforma y 2% Fondo de Excelencia con reglas de desempeno verificables.
+5) **"Why charge a 3% fee?"**  
+It sustains network quality: 1% for platform operations, 2% for the Community Excellence Pool tied to measurable performance.
 
-6) **"¿Ese 2% es un subsidio artificial?"**  
-No. Es un sistema de prueba de reputacion; el fondo no es un regalo, es un dividendo por excelencia operativa.
+6) **"Is the 2% pool just a subsidy?"**  
+No. It is a reputation-proof mechanism; the pool is not a gift, it is a dividend for operational excellence.
 
-7) **"¿Por que USDC y no SOL para UX?"**  
-USDC reduce friccion cognitiva para usuarios no-crypto. La experiencia es en dolares; Solana corre por debajo como motor.
+7) **"Why USDC instead of SOL in the UI?"**  
+USDC reduces cognitive friction for non-crypto users. The experience is dollar-denominated while Solana runs under the hood.
 
-8) **"¿Como verifican trabajos contratados por IA?"**  
-Para trabajos agent-originated, la liberacion requiere firma del cliente o validacion de oraculo (foto/sensor/checklist).
+8) **"How do you verify AI-originated jobs?"**  
+For agent-originated jobs, release requires either client signature or oracle validation (photo/sensor/checklist workflow).
 
-9) **"¿Que tan defendible es frente a copias?"**  
-El contrato se puede copiar; no asi la red de reputacion, la data operativa y el loop de incentivos con clientes recurrentes.
+9) **"How defensible is this against copycats?"**  
+Contracts are copyable; operational reputation data and incentive loops with recurring clients are not.
 
-10) **"¿Cual es su metrica norte?"**  
-Confianza operativa: trabajos completados sin disputa, clientes unicos recurrentes y progreso del Club de los 10.
+10) **"What is your north-star metric?"**  
+Operational trust: completed jobs without dispute, recurring unique clients, and Club of 10 progression.
 
-## Evidencia de seguridad y simulaciones (para jurado tecnico)
+## Security Evidence and Attack Simulations (For Technical Judges)
 
-Durante el desarrollo corrimos pruebas y escenarios de fallo para validar que el flujo economico no-custodio se comporta de forma segura:
+During development, we ran security-focused tests and failure simulations to validate non-custodial flow integrity:
 
-- **Liberacion no autorizada de fondos**: bloqueada por restriccion de actor.  
-  Solo cliente (o oraculo en trabajos agent-originated) puede liberar pago.
+- **Unauthorized payout attempts**: blocked by actor constraints.  
+  Only the client (or oracle in agent-originated jobs) can release escrow.
 
-- **Autoliberacion con disputa activa**: bloqueada por estado.  
-  `iniciar_disputa` pasa el servicio a `UNDER_REVIEW` y frena la autoliberacion por timer.
+- **Auto-release while disputed**: blocked by state checks.  
+  `iniciar_disputa` moves the service to `UNDER_REVIEW` and freezes timer-based release.
 
-- **Contratacion automatica sin limites**: bloqueada por `max_allowance`.  
-  Si un agente intenta crear servicios por encima del umbral permitido, la transaccion falla.
+- **Unbounded autonomous hiring**: blocked by `max_allowance`.  
+  Agent-created services above the threshold fail at the transaction level.
 
-- **Integridad de despliegue**: validamos consistencia de Program ID en contrato, `Anchor.toml` e IDL.
+- **Deployment integrity**: Program ID consistency validated across contract, `Anchor.toml`, and IDL.
 
-- **Resiliencia operacional de upgrade**: resolvimos y documentamos escenarios reales de deploy en devnet:
-  - saldo insuficiente,
+- **Upgrade resilience under real devnet conditions**: documented and resolved:
+  - insufficient balance,
   - `ProgramData account not large enough`,
-  - extension de programa previa al upgrade.
+  - required program extension before upgrade.
 
-- **Escrow no-custodio verificable**: cada servicio expone cuenta PDA y link de verificacion en explorer.
+- **Verifiable non-custodial escrow**: each service exposes a PDA escrow account with explorer verification.
 
-Mensaje para jueces:
-"No solo diseñamos controles en papel: los probamos contra escenarios de abuso y fallos de infraestructura para endurecer el sistema antes del demo final."
+Message to judges:
+"We did not stop at theoretical controls. We tested abuse scenarios and infrastructure failure paths to harden the system before the final demo."
 
-## Cierre para jueces
+## Closing Statement For Judges
 
-Ayudantech no es "otra dApp de pagos": es infraestructura de trabajo real.
-Transformamos friccion financiera en confianza operativa, con UX Web2 y seguridad Solana end-to-end.
+Ayudantech is not "another crypto payments app."  
+It is real-world work infrastructure: Web2 user experience, Solana-grade security and settlement end-to-end.
