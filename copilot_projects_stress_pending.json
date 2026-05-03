@@ -1,0 +1,735 @@
+{
+    "results":  [
+                    {
+                        "slug":  "isabipay-escrow-1",
+                        "name":  "IsabiPay Escrow ",
+                        "oneLiner":  "A Web3 escrow platform providing secure and transparent peer-to-peer payments.",
+                        "similarity":  0.053558844256518676,
+                        "hackathon":  {
+                                          "name":  "Breakout",
+                                          "slug":  "breakout",
+                                          "startDate":  "2025-04-14"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Consumer Apps",
+                                           "key":  "breakout/consumer-apps"
+                                       },
+                                       {
+                                           "name":  "DeFi",
+                                           "key":  "breakout/defi"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/IsabiPay-Escrow-Technology/isabipay-escrow-web-app",
+                                      "demo":  null,
+                                      "presentation":  "https://youtu.be/AWgmozzZk0g?si=gBI_q9m0dMIl_dZk",
+                                      "technicalDemo":  "https://youtu.be/j0yPk9HiQNE?si=pjPLbtmDMNgWC8jr",
+                                      "twitter":  "https://twitter.com/isabipayescrow",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/isabipay-escrow-1"
+                                  },
+                        "evidence":  [
+                                         "Web3 Escrow For Secure, And Transparent P2P Payment",
+                                         "A Web3 escrow platform providing secure and transparent peer-to-peer payments."
+                                     ],
+                        "prize":  null,
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  5
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "p2p payment fraud",
+                                                         "lack of trust in online transactions",
+                                                         "counterparty risk"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "smart contract escrow",
+                                                          "decentralized payment verification",
+                                                          "p2p settlement"
+                                                      ],
+                                     "primitives":  [
+                                                        "escrow",
+                                                        "smart contract",
+                                                        "p2p"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "p2p traders",
+                                                         "freelancers",
+                                                         "online merchants"
+                                                     ]
+                                 },
+                        "crowdedness":  149,
+                        "cluster":  {
+                                        "key":  "v1-c15",
+                                        "label":  "Decentralized Freelance Marketplaces"
+                                    }
+                    },
+                    {
+                        "slug":  "solanascrow",
+                        "name":  "Solanascrow",
+                        "oneLiner":  "A decentralized escrow service on Solana for secure peer-to-peer transactions and marketplace integration.",
+                        "similarity":  0.03225806451612903,
+                        "hackathon":  {
+                                          "name":  "Cypherpunk",
+                                          "slug":  "cypherpunk",
+                                          "startDate":  "2025-09-25"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Consumer Apps",
+                                           "key":  "cypherpunk/consumer-apps"
+                                       },
+                                       {
+                                           "name":  "DeFi",
+                                           "key":  "cypherpunk/defi"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/tacolopo/solanascrow",
+                                      "demo":  null,
+                                      "presentation":  "https://youtu.be/hNtMlSm4ITo",
+                                      "technicalDemo":  "https://youtu.be/tZj9XyImxrM",
+                                      "twitter":  null,
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/solanascrow"
+                                  },
+                        "evidence":  [
+                                         "A decentralized Solana escrow service that can also",
+                                         "A decentralized escrow service on Solana for secure peer-to-peer transactions and marketplace integration."
+                                     ],
+                        "prize":  null,
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  1
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "centralized escrow risk",
+                                                         "high fees in traditional escrow",
+                                                         "lack of trust in p2p trades",
+                                                         "counterparty risk"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "smart contract escrow",
+                                                          "on-chain dispute resolution",
+                                                          "automated fund release",
+                                                          "p2p trade settlement"
+                                                      ],
+                                     "primitives":  [
+                                                        "escrow",
+                                                        "smart contracts",
+                                                        "p2p",
+                                                        "token transfer"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "rust",
+                                                       "anchor",
+                                                       "react"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "p2p traders",
+                                                         "marketplace developers",
+                                                         "freelancers",
+                                                         "digital asset buyers"
+                                                     ]
+                                 },
+                        "crowdedness":  149,
+                        "cluster":  {
+                                        "key":  "v1-c15",
+                                        "label":  "Decentralized Freelance Marketplaces"
+                                    }
+                    },
+                    {
+                        "slug":  "solana-cntt-16",
+                        "name":  "Solana CNTT-16",
+                        "oneLiner":  "A consumer-focused application built on Solana for the Radar hackathon.",
+                        "similarity":  0.03225806451612903,
+                        "hackathon":  {
+                                          "name":  "Radar",
+                                          "slug":  "radar",
+                                          "startDate":  "2024-09-02"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Consumer",
+                                           "key":  "radar/consumer"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/HoangHa2004/Solana",
+                                      "demo":  null,
+                                      "presentation":  "https://www.canva.com/design/DAGSh9i7zi0/uZucI2onmU0GTA80RBhdTg/edit",
+                                      "technicalDemo":  null,
+                                      "twitter":  null,
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/solana-cntt-16"
+                                  },
+                        "evidence":  [
+                                         "About my team’s project",
+                                         "A consumer-focused application built on Solana for the Radar hackathon."
+                                     ],
+                        "prize":  null,
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  3
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "lack of consumer dapps",
+                                                         "complex blockchain interactions"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "user-friendly interface",
+                                                          "solana-based infrastructure"
+                                                      ],
+                                     "primitives":  [
+                                                        "token",
+                                                        "smart-contracts"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "rust",
+                                                       "typescript"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "web3 consumers",
+                                                         "solana users"
+                                                     ]
+                                 },
+                        "crowdedness":  223,
+                        "cluster":  {
+                                        "key":  "v1-c26",
+                                        "label":  "Simplified Solana Payment Solutions"
+                                    }
+                    },
+                    {
+                        "slug":  "x402-sdk-for-solana",
+                        "name":  "x402 SDK for Solana",
+                        "oneLiner":  "A software development kit for implementing the x402 hybrid token standard on Solana.",
+                        "similarity":  0.03125,
+                        "hackathon":  {
+                                          "name":  "Cypherpunk",
+                                          "slug":  "cypherpunk",
+                                          "startDate":  "2025-09-25"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Infrastructure",
+                                           "key":  "cypherpunk/infrastructure"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/xilibi2003/x402-sdk-for-solana",
+                                      "demo":  null,
+                                      "presentation":  "https://youtu.be/dkUcKi0_R40",
+                                      "technicalDemo":  "https://www.youtube.com/watch?v=E-wKweRm36c",
+                                      "twitter":  "https://twitter.com/tinyxiong_eth",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/x402-sdk-for-solana"
+                                  },
+                        "evidence":  [
+                                         "A set of x402 SDK for Solana",
+                                         "A software development kit for implementing the x402 hybrid token standard on Solana."
+                                     ],
+                        "prize":  null,
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  1
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "complex hybrid token implementation",
+                                                         "lack of standardized nft fractionalization",
+                                                         "high barrier to entry for x402"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "developer sdk",
+                                                          "hybrid token standard",
+                                                          "fractionalized nft tooling"
+                                                      ],
+                                     "primitives":  [
+                                                        "hybrid tokens",
+                                                        "nft",
+                                                        "spl-token",
+                                                        "fractionalization"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "rust",
+                                                       "typescript",
+                                                       "anchor"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "solana developers",
+                                                         "nft project creators",
+                                                         "defi protocol builders"
+                                                     ]
+                                 },
+                        "crowdedness":  257,
+                        "cluster":  {
+                                        "key":  "v1-c5",
+                                        "label":  "Solana Data and Monitoring Infrastructure"
+                                    }
+                    },
+                    {
+                        "slug":  "solana-escrow-payment-sep",
+                        "name":  "Solana escrow payment (SEP)",
+                        "oneLiner":  "A secure escrow payment protocol on Solana requiring multiple confirmations for fund release.",
+                        "similarity":  0.03125,
+                        "hackathon":  {
+                                          "name":  "Renaissance",
+                                          "slug":  "renaissance",
+                                          "startDate":  "2024-03-04"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "DeFi \u0026 Payments",
+                                           "key":  "renaissance/defi--payments"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/seplabs/depay-solana",
+                                      "demo":  null,
+                                      "presentation":  "https://docs.google.com/presentation/d/1Pz8gneqORosghoPGSWaImY0oQ8Es1Akd6PtzEYqYoVM/edit?usp=sharing",
+                                      "technicalDemo":  null,
+                                      "twitter":  null,
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/solana-escrow-payment-sep"
+                                  },
+                        "evidence":  [
+                                         "Solana is a high-performance blockchain that is",
+                                         "A secure escrow payment protocol on Solana requiring multiple confirmations for fund release."
+                                     ],
+                        "prize":  null,
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  2
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "irreversible payment risk",
+                                                         "lack of transaction security",
+                                                         "counterparty risk",
+                                                         "unsecured peer-to-peer transfers"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "escrow protocol",
+                                                          "multi-signature confirmation",
+                                                          "conditional fund release",
+                                                          "secure payment gateway"
+                                                      ],
+                                     "primitives":  [
+                                                        "escrow",
+                                                        "smart contract",
+                                                        "multi-sig",
+                                                        "token transfer"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "rust",
+                                                       "anchor"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "p2p traders",
+                                                         "merchants",
+                                                         "freelancers",
+                                                         "e-commerce platforms"
+                                                     ]
+                                 },
+                        "crowdedness":  149,
+                        "cluster":  {
+                                        "key":  "v1-c15",
+                                        "label":  "Decentralized Freelance Marketplaces"
+                                    }
+                    },
+                    {
+                        "slug":  "solana-dev-ai-helper",
+                        "name":  "Solana DEV AI Helper",
+                        "oneLiner":  "AI-powered assistant for building, debugging, and navigating the Solana development ecosystem.",
+                        "similarity":  0.02857142857142857,
+                        "hackathon":  {
+                                          "name":  "Breakout",
+                                          "slug":  "breakout",
+                                          "startDate":  "2025-04-14"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "AI",
+                                           "key":  "breakout/ai"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/xilibi2003/solana-code-mcp",
+                                      "demo":  null,
+                                      "presentation":  "https://www.loom.com/share/3bba93e97dc141359fb08eb09de58c6a?sid=86879db9-1446-4648-80dd-a7efcc4ee6a0",
+                                      "technicalDemo":  "https://www.youtube.com/watch?v=lJD2HCBp95U",
+                                      "twitter":  "https://twitter.com/tinyxiong_eth",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/solana-dev-ai-helper"
+                                  },
+                        "evidence":  [
+                                         "Solana DEV AI Helper",
+                                         "AI-powered assistant for building, debugging, and navigating the Solana development ecosystem."
+                                     ],
+                        "prize":  null,
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  1
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "high barrier to entry for solana dev",
+                                                         "complex anchor syntax",
+                                                         "debugging rust errors",
+                                                         "fragmented documentation"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "ai-assisted development",
+                                                          "natural language to code",
+                                                          "automated error analysis",
+                                                          "interactive dev bot"
+                                                      ],
+                                     "primitives":  [
+                                                        "llm",
+                                                        "ai-agent"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "rust",
+                                                       "anchor",
+                                                       "openai",
+                                                       "typescript"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "solana developers",
+                                                         "rust engineers",
+                                                         "web3 builders"
+                                                     ]
+                                 },
+                        "crowdedness":  325,
+                        "cluster":  {
+                                        "key":  "v1-c14",
+                                        "label":  "Solana AI Agent Infrastructure"
+                                    }
+                    },
+                    {
+                        "slug":  "concierge-marketplace",
+                        "name":  "Concierge Marketplace",
+                        "oneLiner":  "A marketplace for discovering and trading automated trading tools and bots.",
+                        "similarity":  0.02702702702702703,
+                        "hackathon":  {
+                                          "name":  "Radar",
+                                          "slug":  "radar",
+                                          "startDate":  "2024-09-02"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Consumer",
+                                           "key":  "radar/consumer"
+                                       },
+                                       {
+                                           "name":  "DeFi",
+                                           "key":  "radar/defi"
+                                       },
+                                       {
+                                           "name":  "Infrastructure",
+                                           "key":  "radar/infrastructure"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/Degen-Road/concierge",
+                                      "demo":  null,
+                                      "presentation":  "https://1drv.ms/v/s!An2aCDmfVEsEa6yRyTh2d-tSnb4?e=GewCIS",
+                                      "technicalDemo":  null,
+                                      "twitter":  "https://twitter.com/https://x.com/Concierge_MRKT",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/concierge-marketplace"
+                                  },
+                        "evidence":  [
+                                         "dedicated platform for trading automatization tools",
+                                         "A marketplace for discovering and trading automated trading tools and bots."
+                                     ],
+                        "prize":  null,
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  1
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "manual trading inefficiency",
+                                                         "lack of access to trading bots",
+                                                         "fragmented automation tools"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "trading bot marketplace",
+                                                          "automated strategy sharing",
+                                                          "tool discovery platform"
+                                                      ],
+                                     "primitives":  [
+                                                        "marketplace",
+                                                        "trading bots",
+                                                        "smart contracts"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "rust",
+                                                       "react"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "defi traders",
+                                                         "algorithmic traders",
+                                                         "retail investors"
+                                                     ]
+                                 },
+                        "crowdedness":  323,
+                        "cluster":  {
+                                        "key":  "v1-c9",
+                                        "label":  "Solana DEX and Trading Infrastructure"
+                                    }
+                    },
+                    {
+                        "slug":  "solana-a2a-payment",
+                        "name":  "Solana a2a payment",
+                        "oneLiner":  "Account-to-account payment system leveraging Solana Pay for seamless transactions.",
+                        "similarity":  0.029411764705882353,
+                        "hackathon":  {
+                                          "name":  "Cypherpunk",
+                                          "slug":  "cypherpunk",
+                                          "startDate":  "2025-09-25"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Infrastructure",
+                                           "key":  "cypherpunk/infrastructure"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/google-agentic-commerce/a2a-x402",
+                                      "demo":  null,
+                                      "presentation":  "https://www.youtube.com/watch?v=amAq-WHAFs8",
+                                      "technicalDemo":  "https://www.youtube.com/watch?v=amAq-WHAFs8",
+                                      "twitter":  null,
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/solana-a2a-payment"
+                                  },
+                        "evidence":  [
+                                         "a2a payment with Solana Pay support",
+                                         "Account-to-account payment system leveraging Solana Pay for seamless transactions."
+                                     ],
+                        "prize":  null,
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  1
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "high payment processing fees",
+                                                         "slow settlement times",
+                                                         "complex checkout flows"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "a2a payments",
+                                                          "qr code payments",
+                                                          "direct wallet transfers"
+                                                      ],
+                                     "primitives":  [
+                                                        "solana pay",
+                                                        "spl-token",
+                                                        "payments"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "solana pay",
+                                                       "typescript"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "merchants",
+                                                         "e-commerce platforms",
+                                                         "retailers"
+                                                     ]
+                                 },
+                        "crowdedness":  223,
+                        "cluster":  {
+                                        "key":  "v1-c26",
+                                        "label":  "Simplified Solana Payment Solutions"
+                                    }
+                    },
+                    {
+                        "slug":  "ideas-marketplace",
+                        "name":  "Ideas Marketplace",
+                        "oneLiner":  "A decentralized marketplace for buying and selling original creative ideas on Solana.",
+                        "similarity":  0.025,
+                        "hackathon":  {
+                                          "name":  "Renaissance",
+                                          "slug":  "renaissance",
+                                          "startDate":  "2024-03-04"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "DAOs \u0026 Communities",
+                                           "key":  "renaissance/daos--communities"
+                                       },
+                                       {
+                                           "name":  "Consumer Apps",
+                                           "key":  "renaissance/consumer-apps"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/NikodemMarek/solana-coloseum-hackathon",
+                                      "demo":  null,
+                                      "presentation":  "https://www.canva.com/design/DAGBvdDpuWk/dYybQLneGrp71T6gm9gzQg/view?utm_content=DAGBvdDpuWk\u0026utm_campaign=designshare\u0026utm_medium=link\u0026utm_source=editor",
+                                      "technicalDemo":  null,
+                                      "twitter":  null,
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/ideas-marketplace"
+                                  },
+                        "evidence":  [
+                                         "Ideas Marketplace is a digital marketplace, where users",
+                                         "A decentralized marketplace for buying and selling original creative ideas on Solana."
+                                     ],
+                        "prize":  null,
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  2
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "lack of monetization for ideas",
+                                                         "intellectual property theft",
+                                                         "difficulty in valuing early-stage concepts"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "decentralized marketplace",
+                                                          "tokenized ideas",
+                                                          "escrow-based transactions"
+                                                      ],
+                                     "primitives":  [
+                                                        "nft",
+                                                        "marketplace",
+                                                        "escrow"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "react",
+                                                       "typescript"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "entrepreneurs",
+                                                         "creatives",
+                                                         "investors"
+                                                     ]
+                                 },
+                        "crowdedness":  184,
+                        "cluster":  {
+                                        "key":  "v1-c11",
+                                        "label":  "Solana-Based Decentralized E-commerce"
+                                    }
+                    },
+                    {
+                        "slug":  "delance",
+                        "name":  "deLance",
+                        "oneLiner":  "A decentralized freelance marketplace on Solana using smart contracts for secure escrow and milestone payments.",
+                        "similarity":  0.030303030303030304,
+                        "hackathon":  {
+                                          "name":  "Breakout",
+                                          "slug":  "breakout",
+                                          "startDate":  "2025-04-14"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "DeFi",
+                                           "key":  "breakout/defi"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/rpuig/deLance",
+                                      "demo":  null,
+                                      "presentation":  "https://www.loom.com/share/c298313bd94646debe017d18b7f36437?sid=8a395740-7b6a-4528-95c4-420296e1b60d",
+                                      "technicalDemo":  "https://www.youtube.com/watch?v=6p6SG4Z-QmA",
+                                      "twitter":  null,
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/delance"
+                                  },
+                        "evidence":  [
+                                         "The decentralized platform that connects freelancers and clients",
+                                         "A decentralized freelance marketplace on Solana using smart contracts for secure escrow and milestone payments."
+                                     ],
+                        "prize":  null,
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  4
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "high platform fees",
+                                                         "payment disputes",
+                                                         "centralized intermediary risk",
+                                                         "delayed payments"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "smart contract escrow",
+                                                          "milestone payments",
+                                                          "p2p marketplace",
+                                                          "on-chain reputation"
+                                                      ],
+                                     "primitives":  [
+                                                        "escrow",
+                                                        "smart-contract",
+                                                        "payments",
+                                                        "reputation-system"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "rust",
+                                                       "anchor",
+                                                       "react"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "freelancers",
+                                                         "remote workers",
+                                                         "web3 startups",
+                                                         "digital service buyers"
+                                                     ]
+                                 },
+                        "crowdedness":  149,
+                        "cluster":  {
+                                        "key":  "v1-c15",
+                                        "label":  "Decentralized Freelance Marketplaces"
+                                    }
+                    }
+                ],
+    "filtersApplied":  {
+                           "filters":  {
+                                           "winnersOnly":  false,
+                                           "acceleratorOnly":  false
+                                       }
+                       },
+    "totalFound":  11,
+    "hasMore":  true
+}

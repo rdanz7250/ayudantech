@@ -1,0 +1,1 @@
+export function ServiceSearch() { return <div className="p-10 text-center">🔍 Buscador de v0 (Cargando...)</div> }

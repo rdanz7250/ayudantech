@@ -1,0 +1,755 @@
+{
+    "results":  [
+                    {
+                        "slug":  "solanascrow",
+                        "name":  "Solanascrow",
+                        "oneLiner":  "A decentralized escrow service on Solana for secure peer-to-peer transactions and marketplace integration.",
+                        "similarity":  0.058064516129032254,
+                        "hackathon":  {
+                                          "name":  "Cypherpunk",
+                                          "slug":  "cypherpunk",
+                                          "startDate":  "2025-09-25"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Consumer Apps",
+                                           "key":  "cypherpunk/consumer-apps"
+                                       },
+                                       {
+                                           "name":  "DeFi",
+                                           "key":  "cypherpunk/defi"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/tacolopo/solanascrow",
+                                      "demo":  null,
+                                      "presentation":  "https://youtu.be/hNtMlSm4ITo",
+                                      "technicalDemo":  "https://youtu.be/tZj9XyImxrM",
+                                      "twitter":  null,
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/solanascrow"
+                                  },
+                        "evidence":  [
+                                         "A decentralized Solana escrow service that can also",
+                                         "A decentralized escrow service on Solana for secure peer-to-peer transactions and marketplace integration."
+                                     ],
+                        "prize":  null,
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  1
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "centralized escrow risk",
+                                                         "high fees in traditional escrow",
+                                                         "lack of trust in p2p trades",
+                                                         "counterparty risk"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "smart contract escrow",
+                                                          "on-chain dispute resolution",
+                                                          "automated fund release",
+                                                          "p2p trade settlement"
+                                                      ],
+                                     "primitives":  [
+                                                        "escrow",
+                                                        "smart contracts",
+                                                        "p2p",
+                                                        "token transfer"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "rust",
+                                                       "anchor",
+                                                       "react"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "p2p traders",
+                                                         "marketplace developers",
+                                                         "freelancers",
+                                                         "digital asset buyers"
+                                                     ]
+                                 },
+                        "crowdedness":  149,
+                        "cluster":  {
+                                        "key":  "v1-c15",
+                                        "label":  "Decentralized Freelance Marketplaces"
+                                    }
+                    },
+                    {
+                        "slug":  "isabipay-escrow-1",
+                        "name":  "IsabiPay Escrow ",
+                        "oneLiner":  "A Web3 escrow platform providing secure and transparent peer-to-peer payments.",
+                        "similarity":  0.055944055944055944,
+                        "hackathon":  {
+                                          "name":  "Breakout",
+                                          "slug":  "breakout",
+                                          "startDate":  "2025-04-14"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Consumer Apps",
+                                           "key":  "breakout/consumer-apps"
+                                       },
+                                       {
+                                           "name":  "DeFi",
+                                           "key":  "breakout/defi"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/IsabiPay-Escrow-Technology/isabipay-escrow-web-app",
+                                      "demo":  null,
+                                      "presentation":  "https://youtu.be/AWgmozzZk0g?si=gBI_q9m0dMIl_dZk",
+                                      "technicalDemo":  "https://youtu.be/j0yPk9HiQNE?si=pjPLbtmDMNgWC8jr",
+                                      "twitter":  "https://twitter.com/isabipayescrow",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/isabipay-escrow-1"
+                                  },
+                        "evidence":  [
+                                         "Web3 Escrow For Secure, And Transparent P2P Payment",
+                                         "A Web3 escrow platform providing secure and transparent peer-to-peer payments."
+                                     ],
+                        "prize":  null,
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  5
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "p2p payment fraud",
+                                                         "lack of trust in online transactions",
+                                                         "counterparty risk"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "smart contract escrow",
+                                                          "decentralized payment verification",
+                                                          "p2p settlement"
+                                                      ],
+                                     "primitives":  [
+                                                        "escrow",
+                                                        "smart contract",
+                                                        "p2p"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "p2p traders",
+                                                         "freelancers",
+                                                         "online merchants"
+                                                     ]
+                                 },
+                        "crowdedness":  149,
+                        "cluster":  {
+                                        "key":  "v1-c15",
+                                        "label":  "Decentralized Freelance Marketplaces"
+                                    }
+                    },
+                    {
+                        "slug":  "cargoescrow",
+                        "name":  "CargoEscrow",
+                        "oneLiner":  "Solana-based escrow platform automating logistics payments and trust using Incoterms 2020 smart contracts.",
+                        "similarity":  0.04984520123839009,
+                        "hackathon":  {
+                                          "name":  "Cypherpunk",
+                                          "slug":  "cypherpunk",
+                                          "startDate":  "2025-09-25"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Infrastructure",
+                                           "key":  "cypherpunk/infrastructure"
+                                       },
+                                       {
+                                           "name":  "Stablecoins",
+                                           "key":  "cypherpunk/stablecoins"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/cargoescrow/EXW",
+                                      "demo":  null,
+                                      "presentation":  "https://www.youtube.com/watch?v=cJlCoxrJexA",
+                                      "technicalDemo":  "https://www.youtube.com/watch?v=AMvqfVrDk0E",
+                                      "twitter":  "https://twitter.com/CargoEscrow",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/cargoescrow"
+                                  },
+                        "evidence":  [
+                                         "CargoEscrow solves the trust and payment risk in",
+                                         "Solana-based escrow platform automating logistics payments and trust using Incoterms 2020 smart contracts."
+                                     ],
+                        "prize":  null,
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  1
+                                    },
+                        "team":  {
+                                     "count":  1
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "payment risk",
+                                                         "carrier payment delays",
+                                                         "logistics trust issues",
+                                                         "manual settlement"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "smart contract escrow",
+                                                          "automated delivery verification",
+                                                          "on-chain logistics logic",
+                                                          "dispute resolution hub"
+                                                      ],
+                                     "primitives":  [
+                                                        "escrow",
+                                                        "stablecoins",
+                                                        "oracle",
+                                                        "smart-contracts"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "rust",
+                                                       "anchor"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "shippers",
+                                                         "carriers",
+                                                         "logistics providers",
+                                                         "freight forwarders"
+                                                     ]
+                                 },
+                        "crowdedness":  149,
+                        "cluster":  {
+                                        "key":  "v1-c15",
+                                        "label":  "Decentralized Freelance Marketplaces"
+                                    }
+                    },
+                    {
+                        "slug":  "dappr-1",
+                        "name":  "DAPPR",
+                        "oneLiner":  "A decentralized milestone-based escrow platform on Solana for secure, trustless transactions.",
+                        "similarity":  0.04962406015037594,
+                        "hackathon":  {
+                                          "name":  "Cypherpunk",
+                                          "slug":  "cypherpunk",
+                                          "startDate":  "2025-09-25"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Consumer Apps",
+                                           "key":  "cypherpunk/consumer-apps"
+                                       },
+                                       {
+                                           "name":  "DeFi",
+                                           "key":  "cypherpunk/defi"
+                                       },
+                                       {
+                                           "name":  "Undefined",
+                                           "key":  "cypherpunk/undefined"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/Lucky77-afk/Dappr-Rust",
+                                      "demo":  null,
+                                      "presentation":  "https://www.loom.com/share/939041d728404aa2961f8c605b7903d0?sid=246aeff4-1ddc-4b6b-ada9-4c7df97c4b8d",
+                                      "technicalDemo":  "https://www.loom.com/share/d3a0581af2834240b88c7f98e0db07a6?sid=51d576a9-a14f-450e-b802-2e480dc97e35",
+                                      "twitter":  null,
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/dappr-1"
+                                  },
+                        "evidence":  [
+                                         "Dappr Escrow Platform is a decentralized web application",
+                                         "A decentralized milestone-based escrow platform on Solana for secure, trustless transactions."
+                                     ],
+                        "prize":  null,
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  1
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "counterparty risk",
+                                                         "payment disputes",
+                                                         "lack of transparency in freelance work",
+                                                         "unsecured transactions"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "milestone-based escrow",
+                                                          "smart contract automation",
+                                                          "decentralized dispute resolution",
+                                                          "wallet-to-wallet agreements"
+                                                      ],
+                                     "primitives":  [
+                                                        "escrow",
+                                                        "smart contracts",
+                                                        "milestones",
+                                                        "token-transfer"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "rust",
+                                                       "anchor",
+                                                       "react",
+                                                       "web3.js"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "freelancers",
+                                                         "contractors",
+                                                         "service providers",
+                                                         "p2p traders"
+                                                     ]
+                                 },
+                        "crowdedness":  149,
+                        "cluster":  {
+                                        "key":  "v1-c15",
+                                        "label":  "Decentralized Freelance Marketplaces"
+                                    }
+                    },
+                    {
+                        "slug":  "solana-cntt-16",
+                        "name":  "Solana CNTT-16",
+                        "oneLiner":  "A consumer-focused application built on Solana for the Radar hackathon.",
+                        "similarity":  0.03225806451612903,
+                        "hackathon":  {
+                                          "name":  "Radar",
+                                          "slug":  "radar",
+                                          "startDate":  "2024-09-02"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Consumer",
+                                           "key":  "radar/consumer"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/HoangHa2004/Solana",
+                                      "demo":  null,
+                                      "presentation":  "https://www.canva.com/design/DAGSh9i7zi0/uZucI2onmU0GTA80RBhdTg/edit",
+                                      "technicalDemo":  null,
+                                      "twitter":  null,
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/solana-cntt-16"
+                                  },
+                        "evidence":  [
+                                         "About my team’s project",
+                                         "A consumer-focused application built on Solana for the Radar hackathon."
+                                     ],
+                        "prize":  null,
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  3
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "lack of consumer dapps",
+                                                         "complex blockchain interactions"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "user-friendly interface",
+                                                          "solana-based infrastructure"
+                                                      ],
+                                     "primitives":  [
+                                                        "token",
+                                                        "smart-contracts"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "rust",
+                                                       "typescript"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "web3 consumers",
+                                                         "solana users"
+                                                     ]
+                                 },
+                        "crowdedness":  223,
+                        "cluster":  {
+                                        "key":  "v1-c26",
+                                        "label":  "Simplified Solana Payment Solutions"
+                                    }
+                    },
+                    {
+                        "slug":  "solana-dev-ai-helper",
+                        "name":  "Solana DEV AI Helper",
+                        "oneLiner":  "AI-powered assistant for building, debugging, and navigating the Solana development ecosystem.",
+                        "similarity":  0.02857142857142857,
+                        "hackathon":  {
+                                          "name":  "Breakout",
+                                          "slug":  "breakout",
+                                          "startDate":  "2025-04-14"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "AI",
+                                           "key":  "breakout/ai"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/xilibi2003/solana-code-mcp",
+                                      "demo":  null,
+                                      "presentation":  "https://www.loom.com/share/3bba93e97dc141359fb08eb09de58c6a?sid=86879db9-1446-4648-80dd-a7efcc4ee6a0",
+                                      "technicalDemo":  "https://www.youtube.com/watch?v=lJD2HCBp95U",
+                                      "twitter":  "https://twitter.com/tinyxiong_eth",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/solana-dev-ai-helper"
+                                  },
+                        "evidence":  [
+                                         "Solana DEV AI Helper",
+                                         "AI-powered assistant for building, debugging, and navigating the Solana development ecosystem."
+                                     ],
+                        "prize":  null,
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  1
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "high barrier to entry for solana dev",
+                                                         "complex anchor syntax",
+                                                         "debugging rust errors",
+                                                         "fragmented documentation"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "ai-assisted development",
+                                                          "natural language to code",
+                                                          "automated error analysis",
+                                                          "interactive dev bot"
+                                                      ],
+                                     "primitives":  [
+                                                        "llm",
+                                                        "ai-agent"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "rust",
+                                                       "anchor",
+                                                       "openai",
+                                                       "typescript"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "solana developers",
+                                                         "rust engineers",
+                                                         "web3 builders"
+                                                     ]
+                                 },
+                        "crowdedness":  325,
+                        "cluster":  {
+                                        "key":  "v1-c14",
+                                        "label":  "Solana AI Agent Infrastructure"
+                                    }
+                    },
+                    {
+                        "slug":  "solana-buildpack",
+                        "name":  "Solana Buildpack",
+                        "oneLiner":  "A Cloud Native Buildpack for automated installation and configuration of the Solana Tool Suite.",
+                        "similarity":  0.02702702702702703,
+                        "hackathon":  {
+                                          "name":  "Renaissance",
+                                          "slug":  "renaissance",
+                                          "startDate":  "2024-03-04"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Infrastructure",
+                                           "key":  "renaissance/infrastructure"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/amp-buildpacks/solana",
+                                      "demo":  null,
+                                      "presentation":  "https://github.com/amp-buildpacks/solana/blob/main/README.md",
+                                      "technicalDemo":  null,
+                                      "twitter":  null,
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/solana-buildpack"
+                                  },
+                        "evidence":  [
+                                         "A Cloud Native Buildpack that provides the Solana",
+                                         "A Cloud Native Buildpack for automated installation and configuration of the Solana Tool Suite."
+                                     ],
+                        "prize":  null,
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  1
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "complex environment setup",
+                                                         "inconsistent build environments",
+                                                         "manual toolchain installation",
+                                                         "ci/cd configuration overhead"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "cloud native buildpacks",
+                                                          "automated toolchain provisioning",
+                                                          "standardized build environments"
+                                                      ],
+                                     "primitives":  [
+                                                        "infrastructure",
+                                                        "developer tools"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "cloud native buildpacks",
+                                                       "docker",
+                                                       "bash",
+                                                       "rust"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "solana developers",
+                                                         "devops engineers",
+                                                         "smart contract developers"
+                                                     ]
+                                 },
+                        "crowdedness":  257,
+                        "cluster":  {
+                                        "key":  "v1-c5",
+                                        "label":  "Solana Data and Monitoring Infrastructure"
+                                    }
+                    },
+                    {
+                        "slug":  "splitter",
+                        "name":  "Splitter",
+                        "oneLiner":  "A decentralized fund management tool for creating vaults and automatically splitting SOL and SPL tokens among members.",
+                        "similarity":  0.027777777777777776,
+                        "hackathon":  {
+                                          "name":  "Radar",
+                                          "slug":  "radar",
+                                          "startDate":  "2024-09-02"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "DeFi",
+                                           "key":  "radar/defi"
+                                       },
+                                       {
+                                           "name":  "DAOs \u0026 Network States",
+                                           "key":  "radar/daos--network-states"
+                                       },
+                                       {
+                                           "name":  "Payments",
+                                           "key":  "radar/payments"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/mertizal/Web3-Splitter",
+                                      "demo":  null,
+                                      "presentation":  "https://www.canva.com/design/DAGSaeGLWeM/PKdF2_uQqdrXQt-LXAmmvA/edit?utm_content=DAGSaeGLWeM\u0026utm_campaign=designshare\u0026utm_medium=link2\u0026utm_source=sharebutton",
+                                      "technicalDemo":  null,
+                                      "twitter":  "https://twitter.com/https://x.com/SplitterWeb3",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/splitter"
+                                  },
+                        "evidence":  [
+                                         "Splitter is a Web3 solution for groups to",
+                                         "A decentralized fund management tool for creating vaults and automatically splitting SOL and SPL tokens among members."
+                                     ],
+                        "prize":  null,
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  2
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "manual fund distribution",
+                                                         "lack of transparency in group finances",
+                                                         "complex treasury management",
+                                                         "trust issues in shared funds"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "automated revenue sharing",
+                                                          "multi-party vaults",
+                                                          "on-chain distribution logic",
+                                                          "transparent treasury"
+                                                      ],
+                                     "primitives":  [
+                                                        "vault",
+                                                        "token-splitting",
+                                                        "smart-contract-treasury",
+                                                        "spl-tokens"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "rust",
+                                                       "anchor"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "daos",
+                                                         "decentralized teams",
+                                                         "content creator collectives",
+                                                         "charity organizations"
+                                                     ]
+                                 },
+                        "crowdedness":  111,
+                        "cluster":  {
+                                        "key":  "v1-c4",
+                                        "label":  "Solana-Based Charitable Fundraising"
+                                    }
+                    },
+                    {
+                        "slug":  "flexanon",
+                        "name":  "Flexanon",
+                        "oneLiner":  "Anonymous portfolio management and tracking platform on the Solana blockchain.",
+                        "similarity":  0.025,
+                        "hackathon":  {
+                                          "name":  "Cypherpunk",
+                                          "slug":  "cypherpunk",
+                                          "startDate":  "2025-09-25"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Consumer Apps",
+                                           "key":  "cypherpunk/consumer-apps"
+                                       },
+                                       {
+                                           "name":  "Undefined",
+                                           "key":  "cypherpunk/undefined"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/deepakA18/Flexanon",
+                                      "demo":  null,
+                                      "presentation":  "https://www.loom.com/share/7ce6c7f9440348c498d56c1bcbd61050",
+                                      "technicalDemo":  "https://www.loom.com/share/ae6b30e470de45fca38b4f150df289c6",
+                                      "twitter":  "https://twitter.com/0xdeepak18",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/flexanon"
+                                  },
+                        "evidence":  [
+                                         "Your Anonymous Portfolio on Solana",
+                                         "Anonymous portfolio management and tracking platform on the Solana blockchain."
+                                     ],
+                        "prize":  null,
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  2
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "public wallet exposure",
+                                                         "lack of financial privacy",
+                                                         "doxxing risks"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "identity-masked dashboards",
+                                                          "private asset management",
+                                                          "anonymous portfolio sharing"
+                                                      ],
+                                     "primitives":  [
+                                                        "privacy",
+                                                        "portfolio tracker",
+                                                        "identity"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "privacy-conscious investors",
+                                                         "defi users",
+                                                         "high net worth individuals"
+                                                     ]
+                                 },
+                        "crowdedness":  260,
+                        "cluster":  {
+                                        "key":  "v1-c13",
+                                        "label":  "Solana Privacy and Identity Management"
+                                    }
+                    },
+                    {
+                        "slug":  "solcart",
+                        "name":  "Solcart",
+                        "oneLiner":  "Escrow protocol for global dropshipping merchants to secure payments and build trust.",
+                        "similarity":  0.025,
+                        "hackathon":  {
+                                          "name":  "Radar",
+                                          "slug":  "radar",
+                                          "startDate":  "2024-09-02"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Payments",
+                                           "key":  "radar/payments"
+                                       },
+                                       {
+                                           "name":  "Consumer",
+                                           "key":  "radar/consumer"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/Midefolio/solcart-frontend-ts",
+                                      "demo":  null,
+                                      "presentation":  "https://www.canva.com/design/DAGTAUC9kwE/ShgCD8Gs0DtUWUL4nYwP5g/watch?utm_content=DAGTAUC9kwE\u0026utm_campaign=designshare\u0026utm_medium=link\u0026utm_source=editor",
+                                      "technicalDemo":  null,
+                                      "twitter":  "https://twitter.com/https://x.com/solcartglobal",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/solcart"
+                                  },
+                        "evidence":  [
+                                         "Escrow protocol for global drop shipping merchants.",
+                                         "Escrow protocol for global dropshipping merchants to secure payments and build trust."
+                                     ],
+                        "prize":  null,
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  3
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "payment fraud",
+                                                         "lack of trust in dropshipping",
+                                                         "high chargeback rates",
+                                                         "cross-border payment friction"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "escrow protocol",
+                                                          "milestone-based payments",
+                                                          "dispute resolution"
+                                                      ],
+                                     "primitives":  [
+                                                        "escrow",
+                                                        "smart contracts",
+                                                        "stablecoins"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "rust",
+                                                       "anchor"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "dropshipping merchants",
+                                                         "e-commerce platforms",
+                                                         "online shoppers"
+                                                     ]
+                                 },
+                        "crowdedness":  184,
+                        "cluster":  {
+                                        "key":  "v1-c11",
+                                        "label":  "Solana-Based Decentralized E-commerce"
+                                    }
+                    }
+                ],
+    "filtersApplied":  {
+                           "filters":  {
+                                           "winnersOnly":  false,
+                                           "acceleratorOnly":  false
+                                       }
+                       },
+    "totalFound":  11,
+    "hasMore":  true
+}

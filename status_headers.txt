@@ -1,0 +1,32 @@
+HTTP/1.1 200 OK
+Date: Sat, 02 May 2026 06:19:17 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 94
+Connection: keep-alive
+x-railway-cdn-edge: fastly/cache-mia-kmia1760030-MIA
+content-security-policy: default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+etag: W/"5e-CARtv4mWS8LxrjVLkHb4KgRDoYc"
+origin-agent-cluster: ?1
+referrer-policy: no-referrer
+Server: cloudflare
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-copilot-skill-version: 1.2.1
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-permitted-cross-domain-policies: none
+x-railway-edge: railway/us-east4-eqdc4a
+x-railway-request-id: 2mVA8bIIQzy5dDVmc9o55Q
+x-xss-protection: 0
+x-cache: MISS
+x-cache-hits: 0
+x-served-by: cache-mia-kmia1760030-MIA
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=dwcyUp97TtVoPKzA1fa%2Fv5s%2BGV4fDcY0Ga66aGLtgnZd0VTCQoef%2B8DFDlnfqTLftqit9Dl9b9mTlGMXzDb0xEQPHTL9vanaxrNhnwBsgVHb2lfajgHx0lPV1k5iko31rL%2B8rHYq9w%3D%3D"}]}
+CF-RAY: 9f54e9da0c45a55e-MIA
+

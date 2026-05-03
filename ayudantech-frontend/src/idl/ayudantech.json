@@ -1,0 +1,1207 @@
+{
+  "address": "GkZ8KoggYpx9dsCWD4FdFWb9Fj5WTCambzXL8oBxGpCe",
+  "metadata": {
+    "name": "ayudantech",
+    "version": "0.1.0",
+    "spec": "0.1.0",
+    "description": "Created with Anchor"
+  },
+  "instructions": [
+    {
+      "name": "aceptar_servicio",
+      "discriminator": [
+        221,
+        17,
+        135,
+        139,
+        113,
+        245,
+        217,
+        253
+      ],
+      "accounts": [
+        {
+          "name": "servicio",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  115,
+                  101,
+                  114,
+                  118,
+                  105,
+                  99,
+                  105,
+                  111
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "servicio.cliente",
+                "account": "Servicio"
+              },
+              {
+                "kind": "account",
+                "path": "servicio.id_servicio",
+                "account": "Servicio"
+              }
+            ]
+          }
+        },
+        {
+          "name": "tecnico",
+          "writable": true,
+          "signer": true
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "auto_release_after_deadline",
+      "discriminator": [
+        65,
+        2,
+        97,
+        218,
+        242,
+        50,
+        230,
+        237
+      ],
+      "accounts": [
+        {
+          "name": "servicio",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  115,
+                  101,
+                  114,
+                  118,
+                  105,
+                  99,
+                  105,
+                  111
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "servicio.cliente",
+                "account": "Servicio"
+              },
+              {
+                "kind": "account",
+                "path": "servicio.id_servicio",
+                "account": "Servicio"
+              }
+            ]
+          }
+        },
+        {
+          "name": "cliente",
+          "writable": true,
+          "relations": [
+            "servicio"
+          ]
+        },
+        {
+          "name": "tecnico",
+          "writable": true,
+          "signer": true,
+          "relations": [
+            "servicio"
+          ]
+        },
+        {
+          "name": "community_pool",
+          "writable": true
+        },
+        {
+          "name": "platform_treasury",
+          "writable": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "cancelar_servicio_pendiente",
+      "discriminator": [
+        78,
+        121,
+        193,
+        70,
+        210,
+        233,
+        183,
+        84
+      ],
+      "accounts": [
+        {
+          "name": "servicio",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  115,
+                  101,
+                  114,
+                  118,
+                  105,
+                  99,
+                  105,
+                  111
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "servicio.cliente",
+                "account": "Servicio"
+              },
+              {
+                "kind": "account",
+                "path": "servicio.id_servicio",
+                "account": "Servicio"
+              }
+            ]
+          }
+        },
+        {
+          "name": "cliente",
+          "writable": true,
+          "signer": true,
+          "relations": [
+            "servicio"
+          ]
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "crear_o_actualizar_perfil",
+      "discriminator": [
+        55,
+        113,
+        98,
+        234,
+        41,
+        5,
+        187,
+        204
+      ],
+      "accounts": [
+        {
+          "name": "perfil_usuario",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  101,
+                  114,
+                  102,
+                  105,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "user"
+              }
+            ]
+          }
+        },
+        {
+          "name": "user",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "nombre",
+          "type": "string"
+        },
+        {
+          "name": "descripcion",
+          "type": "string"
+        },
+        {
+          "name": "especialidad",
+          "type": "string"
+        },
+        {
+          "name": "tarifa",
+          "type": "u64"
+        },
+        {
+          "name": "user_type",
+          "type": {
+            "defined": {
+              "name": "TipoUsuario"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "crear_servicio",
+      "discriminator": [
+        221,
+        70,
+        114,
+        84,
+        34,
+        89,
+        250,
+        45
+      ],
+      "accounts": [
+        {
+          "name": "servicio",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  115,
+                  101,
+                  114,
+                  118,
+                  105,
+                  99,
+                  105,
+                  111
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "cliente"
+              },
+              {
+                "kind": "arg",
+                "path": "id_servicio"
+              }
+            ]
+          }
+        },
+        {
+          "name": "cliente",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "resolver"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "id_servicio",
+          "type": "u64"
+        },
+        {
+          "name": "monto_estimado",
+          "type": "u64"
+        },
+        {
+          "name": "tecnico",
+          "type": "pubkey"
+        },
+        {
+          "name": "deadline_ts",
+          "type": "i64"
+        },
+        {
+          "name": "id_categoria",
+          "type": "u32"
+        }
+      ]
+    },
+    {
+      "name": "finalizar_y_pagar",
+      "discriminator": [
+        42,
+        159,
+        217,
+        138,
+        125,
+        246,
+        188,
+        80
+      ],
+      "accounts": [
+        {
+          "name": "servicio",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  115,
+                  101,
+                  114,
+                  118,
+                  105,
+                  99,
+                  105,
+                  111
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "servicio.cliente",
+                "account": "Servicio"
+              },
+              {
+                "kind": "account",
+                "path": "servicio.id_servicio",
+                "account": "Servicio"
+              }
+            ]
+          }
+        },
+        {
+          "name": "cliente",
+          "writable": true,
+          "signer": true,
+          "relations": [
+            "servicio"
+          ]
+        },
+        {
+          "name": "tecnico",
+          "writable": true,
+          "relations": [
+            "servicio"
+          ]
+        },
+        {
+          "name": "community_pool",
+          "writable": true
+        },
+        {
+          "name": "platform_treasury",
+          "writable": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "iniciar_disputa",
+      "discriminator": [
+        162,
+        244,
+        132,
+        97,
+        151,
+        165,
+        131,
+        0
+      ],
+      "accounts": [
+        {
+          "name": "servicio",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  115,
+                  101,
+                  114,
+                  118,
+                  105,
+                  99,
+                  105,
+                  111
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "servicio.cliente",
+                "account": "Servicio"
+              },
+              {
+                "kind": "account",
+                "path": "servicio.id_servicio",
+                "account": "Servicio"
+              }
+            ]
+          }
+        },
+        {
+          "name": "cliente",
+          "relations": [
+            "servicio"
+          ]
+        },
+        {
+          "name": "tecnico",
+          "relations": [
+            "servicio"
+          ]
+        },
+        {
+          "name": "actor",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "liberar_pago",
+      "discriminator": [
+        255,
+        92,
+        90,
+        224,
+        66,
+        168,
+        51,
+        209
+      ],
+      "accounts": [
+        {
+          "name": "servicio",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  115,
+                  101,
+                  114,
+                  118,
+                  105,
+                  99,
+                  105,
+                  111
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "servicio.cliente",
+                "account": "Servicio"
+              },
+              {
+                "kind": "account",
+                "path": "servicio.id_servicio",
+                "account": "Servicio"
+              }
+            ]
+          }
+        },
+        {
+          "name": "cliente",
+          "writable": true,
+          "signer": true,
+          "relations": [
+            "servicio"
+          ]
+        },
+        {
+          "name": "tecnico",
+          "writable": true,
+          "relations": [
+            "servicio"
+          ]
+        },
+        {
+          "name": "community_pool",
+          "writable": true
+        },
+        {
+          "name": "platform_treasury",
+          "writable": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "liberar_pago_con_oraculo",
+      "discriminator": [
+        145,
+        74,
+        110,
+        178,
+        113,
+        58,
+        207,
+        11
+      ],
+      "accounts": [
+        {
+          "name": "servicio",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  115,
+                  101,
+                  114,
+                  118,
+                  105,
+                  99,
+                  105,
+                  111
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "servicio.cliente",
+                "account": "Servicio"
+              },
+              {
+                "kind": "account",
+                "path": "servicio.id_servicio",
+                "account": "Servicio"
+              }
+            ]
+          }
+        },
+        {
+          "name": "cliente",
+          "writable": true,
+          "relations": [
+            "servicio"
+          ]
+        },
+        {
+          "name": "tecnico",
+          "writable": true,
+          "relations": [
+            "servicio"
+          ]
+        },
+        {
+          "name": "resolver",
+          "writable": true,
+          "signer": true,
+          "relations": [
+            "servicio"
+          ]
+        },
+        {
+          "name": "community_pool",
+          "writable": true
+        },
+        {
+          "name": "platform_treasury",
+          "writable": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "raise_dispute",
+      "discriminator": [
+        41,
+        243,
+        1,
+        51,
+        150,
+        95,
+        246,
+        73
+      ],
+      "accounts": [
+        {
+          "name": "servicio",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  115,
+                  101,
+                  114,
+                  118,
+                  105,
+                  99,
+                  105,
+                  111
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "servicio.cliente",
+                "account": "Servicio"
+              },
+              {
+                "kind": "account",
+                "path": "servicio.id_servicio",
+                "account": "Servicio"
+              }
+            ]
+          }
+        },
+        {
+          "name": "cliente",
+          "relations": [
+            "servicio"
+          ]
+        },
+        {
+          "name": "tecnico",
+          "relations": [
+            "servicio"
+          ]
+        },
+        {
+          "name": "actor",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "resolve_dispute",
+      "discriminator": [
+        231,
+        6,
+        202,
+        6,
+        96,
+        103,
+        12,
+        230
+      ],
+      "accounts": [
+        {
+          "name": "servicio",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  115,
+                  101,
+                  114,
+                  118,
+                  105,
+                  99,
+                  105,
+                  111
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "servicio.cliente",
+                "account": "Servicio"
+              },
+              {
+                "kind": "account",
+                "path": "servicio.id_servicio",
+                "account": "Servicio"
+              }
+            ]
+          }
+        },
+        {
+          "name": "cliente",
+          "writable": true,
+          "relations": [
+            "servicio"
+          ]
+        },
+        {
+          "name": "tecnico",
+          "writable": true,
+          "relations": [
+            "servicio"
+          ]
+        },
+        {
+          "name": "resolver",
+          "writable": true,
+          "signer": true,
+          "relations": [
+            "servicio"
+          ]
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "tecnico_bps",
+          "type": "u16"
+        }
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "name": "PerfilUsuario",
+      "discriminator": [
+        151,
+        112,
+        228,
+        49,
+        160,
+        79,
+        152,
+        113
+      ]
+    },
+    {
+      "name": "Servicio",
+      "discriminator": [
+        60,
+        97,
+        215,
+        58,
+        85,
+        67,
+        251,
+        152
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "DisputeRaised",
+      "discriminator": [
+        246,
+        167,
+        109,
+        37,
+        142,
+        45,
+        38,
+        176
+      ]
+    },
+    {
+      "name": "DisputeResolved",
+      "discriminator": [
+        121,
+        64,
+        249,
+        153,
+        139,
+        128,
+        236,
+        187
+      ]
+    },
+    {
+      "name": "ServicioCancelado",
+      "discriminator": [
+        241,
+        109,
+        134,
+        198,
+        184,
+        19,
+        207,
+        173
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "code": 6000,
+      "name": "EstadoInvalido",
+      "msg": "El servicio no está en el estado correcto."
+    },
+    {
+      "code": 6001,
+      "name": "TecnicoYaAsignado",
+      "msg": "Este servicio ya tiene un técnico asignado."
+    },
+    {
+      "code": 6002,
+      "name": "TecnicoNoCoincide",
+      "msg": "El tecnico firmante no coincide con el servicio."
+    },
+    {
+      "code": 6003,
+      "name": "ServicioEnDisputa",
+      "msg": "El servicio esta en disputa."
+    },
+    {
+      "code": 6004,
+      "name": "ActorNoAutorizado",
+      "msg": "Actor no autorizado para esta accion."
+    },
+    {
+      "code": 6005,
+      "name": "DeadlineInvalido",
+      "msg": "El deadline no es valido."
+    },
+    {
+      "code": 6006,
+      "name": "DeadlineExcedeMaximo",
+      "msg": "El deadline excede la ventana maxima permitida."
+    },
+    {
+      "code": 6007,
+      "name": "DeadlineNoCumplido",
+      "msg": "El deadline aun no se cumple."
+    },
+    {
+      "code": 6008,
+      "name": "SplitInvalido",
+      "msg": "El split de resolucion es invalido."
+    },
+    {
+      "code": 6009,
+      "name": "MontoInvalido",
+      "msg": "El monto del servicio es invalido."
+    },
+    {
+      "code": 6010,
+      "name": "DireccionInvalida",
+      "msg": "Direccion invalida para la operacion."
+    },
+    {
+      "code": 6011,
+      "name": "BondInvalido",
+      "msg": "El estado del bond de disputa es invalido."
+    },
+    {
+      "code": 6012,
+      "name": "TimestampInvalido",
+      "msg": "Timestamp invalido para la operacion."
+    },
+    {
+      "code": 6013,
+      "name": "CancelacionAunNoDisponible",
+      "msg": "La cancelacion todavia no esta habilitada en esta ventana de tiempo."
+    },
+    {
+      "code": 6014,
+      "name": "FondosInsuficientes",
+      "msg": "Fondos insuficientes en la cuenta de servicio."
+    },
+    {
+      "code": 6015,
+      "name": "PerfilInvalido",
+      "msg": "Los datos del perfil son invalidos."
+    },
+    {
+      "code": 6016,
+      "name": "TarifaInvalida",
+      "msg": "La tarifa del tecnico debe ser mayor a cero."
+    },
+    {
+      "code": 6017,
+      "name": "MaxAllowanceExcedido",
+      "msg": "El monto excede el max_allowance para contrataciones automaticas."
+    },
+    {
+      "code": 6018,
+      "name": "MetodoVerificacionInvalido",
+      "msg": "Metodo de verificacion invalido para esta operacion."
+    }
+  ],
+  "types": [
+    {
+      "name": "DisputeRaised",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "servicio",
+            "type": "pubkey"
+          },
+          {
+            "name": "cliente",
+            "type": "pubkey"
+          },
+          {
+            "name": "tecnico",
+            "type": "pubkey"
+          },
+          {
+            "name": "actor",
+            "type": "pubkey"
+          },
+          {
+            "name": "monto",
+            "type": "u64"
+          },
+          {
+            "name": "deadline_ts",
+            "type": "i64"
+          },
+          {
+            "name": "bond_lamports",
+            "type": "u64"
+          },
+          {
+            "name": "timestamp",
+            "type": "i64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "DisputeResolved",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "servicio",
+            "type": "pubkey"
+          },
+          {
+            "name": "cliente",
+            "type": "pubkey"
+          },
+          {
+            "name": "tecnico",
+            "type": "pubkey"
+          },
+          {
+            "name": "resolver",
+            "type": "pubkey"
+          },
+          {
+            "name": "monto_total",
+            "type": "u64"
+          },
+          {
+            "name": "bond_lamports",
+            "type": "u64"
+          },
+          {
+            "name": "tecnico_bps",
+            "type": "u16"
+          },
+          {
+            "name": "tecnico_amount",
+            "type": "u64"
+          },
+          {
+            "name": "cliente_amount",
+            "type": "u64"
+          },
+          {
+            "name": "timestamp",
+            "type": "i64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PerfilUsuario",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "user",
+            "type": "pubkey"
+          },
+          {
+            "name": "nombre",
+            "type": "string"
+          },
+          {
+            "name": "descripcion",
+            "type": "string"
+          },
+          {
+            "name": "especialidad",
+            "type": "string"
+          },
+          {
+            "name": "tarifa",
+            "type": "u64"
+          },
+          {
+            "name": "servicios_completados",
+            "type": "u64"
+          },
+          {
+            "name": "user_type",
+            "type": {
+              "defined": {
+                "name": "TipoUsuario"
+              }
+            }
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Servicio",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "cliente",
+            "type": "pubkey"
+          },
+          {
+            "name": "tecnico",
+            "type": "pubkey"
+          },
+          {
+            "name": "resolver",
+            "type": "pubkey"
+          },
+          {
+            "name": "agent_id",
+            "type": "pubkey"
+          },
+          {
+            "name": "monto",
+            "type": "u64"
+          },
+          {
+            "name": "comision",
+            "type": "u64"
+          },
+          {
+            "name": "estado",
+            "type": "u8"
+          },
+          {
+            "name": "id_categoria",
+            "type": "u32"
+          },
+          {
+            "name": "id_servicio",
+            "type": "u64"
+          },
+          {
+            "name": "created_at",
+            "type": "i64"
+          },
+          {
+            "name": "deadline_ts",
+            "type": "i64"
+          },
+          {
+            "name": "fecha_limite",
+            "type": "i64"
+          },
+          {
+            "name": "verification_method",
+            "type": "u8"
+          },
+          {
+            "name": "disputed",
+            "type": "bool"
+          },
+          {
+            "name": "dispute_bond",
+            "type": "u64"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ServicioCancelado",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "servicio",
+            "type": "pubkey"
+          },
+          {
+            "name": "cliente",
+            "type": "pubkey"
+          },
+          {
+            "name": "tecnico",
+            "type": "pubkey"
+          },
+          {
+            "name": "monto",
+            "type": "u64"
+          },
+          {
+            "name": "deadline_ts",
+            "type": "i64"
+          },
+          {
+            "name": "timestamp",
+            "type": "i64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "TipoUsuario",
+      "type": {
+        "kind": "enum",
+        "variants": [
+          {
+            "name": "Cliente"
+          },
+          {
+            "name": "Tecnico"
+          },
+          {
+            "name": "Ambos"
+          }
+        ]
+      }
+    }
+  ]
+}

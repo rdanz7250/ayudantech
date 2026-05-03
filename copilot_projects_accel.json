@@ -1,0 +1,889 @@
+{
+    "results":  [
+                    {
+                        "slug":  "carbonpay",
+                        "name":  "CarbonPay",
+                        "oneLiner":  "A Solana-based platform for tokenizing, trading, and retiring certified carbon credits with on-chain transparency.",
+                        "similarity":  0.08173160173160172,
+                        "hackathon":  {
+                                          "name":  "Breakout",
+                                          "slug":  "breakout",
+                                          "startDate":  "2025-04-14"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "DeFi",
+                                           "key":  "breakout/defi"
+                                       },
+                                       {
+                                           "name":  "DePIN",
+                                           "key":  "breakout/depin"
+                                       },
+                                       {
+                                           "name":  "Stablecoins",
+                                           "key":  "breakout/stablecoins"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/CarbonPay-Eco/carbonpay-platform",
+                                      "demo":  null,
+                                      "presentation":  "https://youtu.be/oGQ1O1MNACI",
+                                      "technicalDemo":  "https://youtu.be/P_0bcvvDQdE",
+                                      "twitter":  "https://twitter.com/carbonpayeco",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/carbonpay"
+                                  },
+                        "evidence":  [
+                                         "CarbonPay is a global platform on Solana that",
+                                         "A Solana-based platform for tokenizing, trading, and retiring certified carbon credits with on-chain transparency."
+                                     ],
+                        "prize":  null,
+                        "accelerator":  {
+                                            "companySlug":  "cloak",
+                                            "companyName":  "Cloak",
+                                            "batchKey":  "accelerator/c4",
+                                            "batchName":  "C4"
+                                        },
+                        "metrics":  {
+                                        "updatesCount":  1
+                                    },
+                        "team":  {
+                                     "count":  3
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "opaque carbon credit markets",
+                                                         "lack of traceability in offsetting",
+                                                         "fragmented carbon liquidity",
+                                                         "slow credit retirement processes"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "carbon credit tokenization",
+                                                          "nft-based credit retirement",
+                                                          "decentralized carbon marketplace",
+                                                          "on-chain verification"
+                                                      ],
+                                     "primitives":  [
+                                                        "nft",
+                                                        "tokenization",
+                                                        "smart-contracts",
+                                                        "marketplace"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "ipfs",
+                                                       "rust",
+                                                       "anchor"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "corporations",
+                                                         "carbon project developers",
+                                                         "environmental organizations",
+                                                         "esg investors"
+                                                     ]
+                                 },
+                        "crowdedness":  138,
+                        "cluster":  {
+                                        "key":  "v1-c29",
+                                        "label":  "Solar Energy DePIN and Verification"
+                                    }
+                    },
+                    {
+                        "slug":  "urani",
+                        "name":  "URANI",
+                        "oneLiner":  "Intent-based swap aggregator on Solana providing MEV protection and price optimization for secure trading.",
+                        "similarity":  0.06516339869281046,
+                        "hackathon":  {
+                                          "name":  "Renaissance",
+                                          "slug":  "renaissance",
+                                          "startDate":  "2024-03-04"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "DeFi \u0026 Payments",
+                                           "key":  "renaissance/defi--payments"
+                                       },
+                                       {
+                                           "name":  "Consumer Apps",
+                                           "key":  "renaissance/consumer-apps"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/urani-labs",
+                                      "demo":  null,
+                                      "presentation":  "https://www.loom.com/share/84014b7877ab42e6929c0f381cbb8cd1?sid=545d0aaa-57b6-424c-8b6e-8a3239d615d0",
+                                      "technicalDemo":  null,
+                                      "twitter":  "https://twitter.com/https://twitter.com/urani_labs",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/urani"
+                                  },
+                        "evidence":  [
+                                         "intent-based swap aggregator, bringing protection against toxic MEV at the application layer and ensuring secure trading for the next billion users. Together with limit orders by design, a competitive liquidity marketplace, and a novel",
+                                         "Intent-based swap aggregator on Solana providing MEV protection and price optimization for secure trading."
+                                     ],
+                        "prize":  {
+                                      "type":  "TRACK_PRIZE",
+                                      "name":  "1st Place - DeFi \u0026 Payments",
+                                      "placement":  1,
+                                      "amount":  30000,
+                                      "trackName":  "DeFi \u0026 Payments"
+                                  },
+                        "accelerator":  {
+                                            "companySlug":  "urani",
+                                            "companyName":  "Urani",
+                                            "batchKey":  "accelerator/c1",
+                                            "batchName":  "C1"
+                                        },
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  3
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "toxic mev",
+                                                         "slippage",
+                                                         "front-running",
+                                                         "sandwich attacks",
+                                                         "inefficient price discovery"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "intent-based swaps",
+                                                          "swap aggregation",
+                                                          "mev mitigation",
+                                                          "batch auctions",
+                                                          "liquidity marketplace"
+                                                      ],
+                                     "primitives":  [
+                                                        "dex aggregator",
+                                                        "limit orders",
+                                                        "mev protection",
+                                                        "intents"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "rust"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "defi traders",
+                                                         "market makers",
+                                                         "searchers",
+                                                         "retail users"
+                                                     ]
+                                 },
+                        "crowdedness":  323,
+                        "cluster":  {
+                                        "key":  "v1-c9",
+                                        "label":  "Solana DEX and Trading Infrastructure"
+                                    }
+                    },
+                    {
+                        "slug":  "pregame",
+                        "name":  "Pregame",
+                        "oneLiner":  "A trustless peer-to-peer betting platform for wagering against anyone online.",
+                        "similarity":  0.05725806451612903,
+                        "hackathon":  {
+                                          "name":  "Radar",
+                                          "slug":  "radar",
+                                          "startDate":  "2024-09-02"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "DeFi",
+                                           "key":  "radar/defi"
+                                       },
+                                       {
+                                           "name":  "Consumer",
+                                           "key":  "radar/consumer"
+                                       },
+                                       {
+                                           "name":  "Gaming",
+                                           "key":  "radar/gaming"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/steelthedev/pregame",
+                                      "demo":  null,
+                                      "presentation":  "https://www.tella.tv/video/trustless-peer-to-peer-betting-c2fs",
+                                      "technicalDemo":  null,
+                                      "twitter":  "https://twitter.com/https://x.com/pregame_hq",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/pregame"
+                                  },
+                        "evidence":  [
+                                         "A platform that lets you bet against anyone",
+                                         "A trustless peer-to-peer betting platform for wagering against anyone online."
+                                     ],
+                        "prize":  {
+                                      "type":  "TRACK_PRIZE",
+                                      "name":  "1st Place - Consumer",
+                                      "placement":  1,
+                                      "amount":  25000,
+                                      "trackName":  "Consumer"
+                                  },
+                        "accelerator":  {
+                                            "companySlug":  "pregame",
+                                            "companyName":  "Pregame",
+                                            "batchKey":  "accelerator/c2",
+                                            "batchName":  "C2"
+                                        },
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  1
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "centralized bookmakers",
+                                                         "high house edge",
+                                                         "limited betting markets",
+                                                         "lack of trust in p2p bets"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "p2p betting",
+                                                          "decentralized oracle integration",
+                                                          "escrowed smart contracts",
+                                                          "social betting"
+                                                      ],
+                                     "primitives":  [
+                                                        "oracle",
+                                                        "escrow",
+                                                        "smart-contract",
+                                                        "betting-market"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "switchboard",
+                                                       "rust",
+                                                       "anchor"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "sports bettors",
+                                                         "gamers",
+                                                         "social media users",
+                                                         "prediction market participants"
+                                                     ]
+                                 },
+                        "crowdedness":  176,
+                        "cluster":  {
+                                        "key":  "v1-c18",
+                                        "label":  "Solana Competitive Wagering and Betting"
+                                    }
+                    },
+                    {
+                        "slug":  "txtx",
+                        "name":  "Txtx",
+                        "oneLiner":  "A developer tool for managing smart contract infrastructure through secure and reproducible runbooks.",
+                        "similarity":  0.05477941176470588,
+                        "hackathon":  {
+                                          "name":  "Radar",
+                                          "slug":  "radar",
+                                          "startDate":  "2024-09-02"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "DePIN",
+                                           "key":  "radar/depin"
+                                       },
+                                       {
+                                           "name":  "Infrastructure",
+                                           "key":  "radar/infrastructure"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/txtx/txtx",
+                                      "demo":  null,
+                                      "presentation":  "https://youtu.be/C7GeZKrT_d0",
+                                      "technicalDemo":  null,
+                                      "twitter":  "https://twitter.com/https://x.com/txtxrun",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/txtx"
+                                  },
+                        "evidence":  [
+                                         "Txtx turns the stress, pain and complexity of",
+                                         "A developer tool for managing smart contract infrastructure through secure and reproducible runbooks."
+                                     ],
+                        "prize":  {
+                                      "type":  "TRACK_PRIZE",
+                                      "name":  "1st Place - Infrastructure",
+                                      "placement":  1,
+                                      "amount":  25000,
+                                      "trackName":  "Infrastructure"
+                                  },
+                        "accelerator":  {
+                                            "companySlug":  "txtx-1",
+                                            "companyName":  "Txtx",
+                                            "batchKey":  "accelerator/c2",
+                                            "batchName":  "C2"
+                                        },
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  2
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "complex infrastructure management",
+                                                         "manual deployment errors",
+                                                         "lack of reproducibility",
+                                                         "fragmented devops workflows"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "infrastructure-as-code",
+                                                          "automated runbooks",
+                                                          "standardized deployment blueprints",
+                                                          "secure devops pipeline"
+                                                      ],
+                                     "primitives":  [
+                                                        "smart contract",
+                                                        "infrastructure",
+                                                        "devops"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "rust",
+                                                       "typescript"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "smart contract developers",
+                                                         "web3 devops engineers",
+                                                         "blockchain infrastructure providers"
+                                                     ]
+                                 },
+                        "crowdedness":  257,
+                        "cluster":  {
+                                        "key":  "v1-c5",
+                                        "label":  "Solana Data and Monitoring Infrastructure"
+                                    }
+                    },
+                    {
+                        "slug":  "mcpay",
+                        "name":  "MCPay",
+                        "oneLiner":  "Monetize Model Context Protocol tools and AI agent capabilities using the x402 payment standard on Solana.",
+                        "similarity":  0.05202020202020202,
+                        "hackathon":  {
+                                          "name":  "Cypherpunk",
+                                          "slug":  "cypherpunk",
+                                          "startDate":  "2025-09-25"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Consumer Apps",
+                                           "key":  "cypherpunk/consumer-apps"
+                                       },
+                                       {
+                                           "name":  "Infrastructure",
+                                           "key":  "cypherpunk/infrastructure"
+                                       },
+                                       {
+                                           "name":  "Stablecoins",
+                                           "key":  "cypherpunk/stablecoins"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/microchipgnu/MCPay",
+                                      "demo":  null,
+                                      "presentation":  "https://youtu.be/00LULE4sDJY",
+                                      "technicalDemo":  "https://youtu.be/KAqft_GZBuY",
+                                      "twitter":  "https://twitter.com/mcpaytech",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/mcpay"
+                                  },
+                        "evidence":  [
+                                         "Charge for Model Context Protocol tools, data sources",
+                                         "Monetize Model Context Protocol tools and AI agent capabilities using the x402 payment standard on Solana."
+                                     ],
+                        "prize":  {
+                                      "type":  "TRACK_PRIZE",
+                                      "name":  "1st Place - Stablecoins",
+                                      "placement":  1,
+                                      "amount":  25000,
+                                      "trackName":  "Stablecoins"
+                                  },
+                        "accelerator":  {
+                                            "companySlug":  "frames",
+                                            "companyName":  "Frames",
+                                            "batchKey":  "accelerator/c4",
+                                            "batchName":  "C4"
+                                        },
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  1
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "ai tool monetization",
+                                                         "agent payment friction",
+                                                         "lack of standardized billing"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "x402 protocol",
+                                                          "automated agent payments",
+                                                          "mcp tool billing"
+                                                      ],
+                                     "primitives":  [
+                                                        "payments",
+                                                        "stablecoins",
+                                                        "smart contracts"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "model context protocol",
+                                                       "x402",
+                                                       "typescript"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "ai developers",
+                                                         "mcp tool creators",
+                                                         "agent operators"
+                                                     ]
+                                 },
+                        "crowdedness":  325,
+                        "cluster":  {
+                                        "key":  "v1-c14",
+                                        "label":  "Solana AI Agent Infrastructure"
+                                    }
+                    },
+                    {
+                        "slug":  "banger",
+                        "name":  "Banger",
+                        "oneLiner":  "A marketplace for buying and selling tweets to support creators and monetize social engagement.",
+                        "similarity":  0.04486215538847117,
+                        "hackathon":  {
+                                          "name":  "Renaissance",
+                                          "slug":  "renaissance",
+                                          "startDate":  "2024-03-04"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Consumer Apps",
+                                           "key":  "renaissance/consumer-apps"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/Mumbo-Jumbo-3/banger-program",
+                                      "demo":  null,
+                                      "presentation":  "https://youtu.be/XdKEDNxxkyY",
+                                      "technicalDemo":  null,
+                                      "twitter":  "https://twitter.com/https://twitter.com/banger_lol_",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/banger"
+                                  },
+                        "evidence":  [
+                                         "Buy and sell tweets while supporting creators, having",
+                                         "A marketplace for buying and selling tweets to support creators and monetize social engagement."
+                                     ],
+                        "prize":  {
+                                      "type":  "TRACK_PRIZE",
+                                      "name":  "1st Place - Consumer Apps",
+                                      "placement":  1,
+                                      "amount":  30000,
+                                      "trackName":  "Consumer Apps"
+                                  },
+                        "accelerator":  {
+                                            "companySlug":  "banger",
+                                            "companyName":  "Banger",
+                                            "batchKey":  "accelerator/c1",
+                                            "batchName":  "C1"
+                                        },
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  2
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "creator monetization",
+                                                         "lack of social media value capture",
+                                                         "limited engagement incentives"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "tweet marketplace",
+                                                          "social-fi integration",
+                                                          "content tokenization"
+                                                      ],
+                                     "primitives":  [
+                                                        "nft",
+                                                        "social-fi",
+                                                        "marketplace",
+                                                        "tokenization"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "react",
+                                                       "web3.js"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "content creators",
+                                                         "social media users",
+                                                         "speculators",
+                                                         "crypto enthusiasts"
+                                                     ]
+                                 },
+                        "crowdedness":  120,
+                        "cluster":  {
+                                        "key":  "v1-c27",
+                                        "label":  "Social Media Incentive Platforms"
+                                    }
+                    },
+                    {
+                        "slug":  "cloak-or-solana-privacy-layer",
+                        "name":  "Cloak | Solana Privacy Layer",
+                        "oneLiner":  "A privacy layer for Solana enabling anonymous payments through decentralized pools and miner-driven anonymity sets.",
+                        "similarity":  0.05071119356833642,
+                        "hackathon":  {
+                                          "name":  "Cypherpunk",
+                                          "slug":  "cypherpunk",
+                                          "startDate":  "2025-09-25"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Consumer Apps",
+                                           "key":  "cypherpunk/consumer-apps"
+                                       },
+                                       {
+                                           "name":  "DeFi",
+                                           "key":  "cypherpunk/defi"
+                                       },
+                                       {
+                                           "name":  "Infrastructure",
+                                           "key":  "cypherpunk/infrastructure"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/Machine-Labz/cloak",
+                                      "demo":  null,
+                                      "presentation":  "https://www.loom.com/share/d46a6ee19449467d815ab719e4ee6ccc",
+                                      "technicalDemo":  "https://youtu.be/csxQMtTNtuk",
+                                      "twitter":  "https://twitter.com/cloaklabz",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/cloak-or-solana-privacy-layer"
+                                  },
+                        "evidence":  [
+                                         "Privacy has become the last missing piece of",
+                                         "A privacy layer for Solana enabling anonymous payments through decentralized pools and miner-driven anonymity sets."
+                                     ],
+                        "prize":  {
+                                      "type":  "TRACK_PRIZE",
+                                      "name":  "3rd Place - Stablecoins",
+                                      "placement":  3,
+                                      "amount":  15000,
+                                      "trackName":  "Stablecoins"
+                                  },
+                        "accelerator":  {
+                                            "companySlug":  "cloak",
+                                            "companyName":  "Cloak",
+                                            "batchKey":  "accelerator/c4",
+                                            "batchName":  "C4"
+                                        },
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  2
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "transaction traceability",
+                                                         "public ledger exposure",
+                                                         "lack of financial privacy"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "privacy pool",
+                                                          "transaction mixing",
+                                                          "miner-generated volume"
+                                                      ],
+                                     "primitives":  [
+                                                        "privacy pool",
+                                                        "token-mixing",
+                                                        "incentivized mining"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "rust",
+                                                       "anchor",
+                                                       "react"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "privacy-conscious users",
+                                                         "defi traders",
+                                                         "crypto miners"
+                                                     ]
+                                 },
+                        "crowdedness":  260,
+                        "cluster":  {
+                                        "key":  "v1-c13",
+                                        "label":  "Solana Privacy and Identity Management"
+                                    }
+                    },
+                    {
+                        "slug":  "hylo",
+                        "name":  "Hylo",
+                        "oneLiner":  "An autonomous dual-token stablecoin protocol backed by Solana liquid staking tokens.",
+                        "similarity":  0.046474358974358976,
+                        "hackathon":  {
+                                          "name":  "Radar",
+                                          "slug":  "radar",
+                                          "startDate":  "2024-09-02"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "DeFi",
+                                           "key":  "radar/defi"
+                                       },
+                                       {
+                                           "name":  "Payments",
+                                           "key":  "radar/payments"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/hylo-so/protocol",
+                                      "demo":  null,
+                                      "presentation":  "https://vimeo.com/1017778466",
+                                      "technicalDemo":  null,
+                                      "twitter":  "https://twitter.com/https://x.com/hylo_so",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/hylo"
+                                  },
+                        "evidence":  [
+                                         "Hylo is building Better Internet Money with an",
+                                         "An autonomous dual-token stablecoin protocol backed by Solana liquid staking tokens."
+                                     ],
+                        "prize":  {
+                                      "type":  "TRACK_PRIZE",
+                                      "name":  "2nd Place - Payments",
+                                      "placement":  2,
+                                      "amount":  20000,
+                                      "trackName":  "Payments"
+                                  },
+                        "accelerator":  {
+                                            "companySlug":  "hylo",
+                                            "companyName":  "Hylo",
+                                            "batchKey":  "accelerator/c2",
+                                            "batchName":  "C2"
+                                        },
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  3
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "stablecoin volatility",
+                                                         "centralized collateral risks",
+                                                         "underutilized lst liquidity",
+                                                         "capital inefficiency"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "dual-token system",
+                                                          "lst-backed stablecoin",
+                                                          "algorithmic stability",
+                                                          "decentralized reserve management"
+                                                      ],
+                                     "primitives":  [
+                                                        "stablecoin",
+                                                        "liquid staking",
+                                                        "lst",
+                                                        "oracle",
+                                                        "yield-bearing asset"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "rust",
+                                                       "anchor"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "defi users",
+                                                         "yield farmers",
+                                                         "stablecoin holders",
+                                                         "solana ecosystem participants"
+                                                     ]
+                                 },
+                        "crowdedness":  257,
+                        "cluster":  {
+                                        "key":  "v1-c8",
+                                        "label":  "Solana Yield and DeFi Optimization"
+                                    }
+                    },
+                    {
+                        "slug":  "capitola",
+                        "name":  "Capitola",
+                        "oneLiner":  "A prediction market meta-aggregator providing the best prices and aggregated liquidity across multiple platforms.",
+                        "similarity":  0.046153846153846156,
+                        "hackathon":  {
+                                          "name":  "Cypherpunk",
+                                          "slug":  "cypherpunk",
+                                          "startDate":  "2025-09-25"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Consumer Apps",
+                                           "key":  "cypherpunk/consumer-apps"
+                                       },
+                                       {
+                                           "name":  "DeFi",
+                                           "key":  "cypherpunk/defi"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/ryanchern/capitola-app",
+                                      "demo":  null,
+                                      "presentation":  "https://youtu.be/dlZzcUcGkH0",
+                                      "technicalDemo":  "https://youtu.be/cXRmUpj7sGk",
+                                      "twitter":  "https://twitter.com/ryanchern",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/capitola"
+                                  },
+                        "evidence":  [
+                                         "Capitola is a prediction markets meta-aggregator that enables users to trade all events at the best price",
+                                         "A prediction market meta-aggregator providing the best prices and aggregated liquidity across multiple platforms."
+                                     ],
+                        "prize":  {
+                                      "type":  "TRACK_PRIZE",
+                                      "name":  "1st Place - Consumer Apps",
+                                      "placement":  1,
+                                      "amount":  25000,
+                                      "trackName":  "Consumer Apps"
+                                  },
+                        "accelerator":  {
+                                            "companySlug":  "capitola-research",
+                                            "companyName":  "Capitola Research",
+                                            "batchKey":  "accelerator/c4",
+                                            "batchName":  "C4"
+                                        },
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  1
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "fragmented liquidity",
+                                                         "price disparity",
+                                                         "inefficient market access",
+                                                         "complex user experience"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "meta-aggregation",
+                                                          "smart order routing",
+                                                          "cross-platform integration"
+                                                      ],
+                                     "primitives":  [
+                                                        "prediction market",
+                                                        "aggregator",
+                                                        "oracle"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "react",
+                                                       "typescript"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "prediction market traders",
+                                                         "arbitrageurs",
+                                                         "defi users"
+                                                     ]
+                                 },
+                        "crowdedness":  149,
+                        "cluster":  {
+                                        "key":  "v1-c3",
+                                        "label":  "Solana Prediction Markets"
+                                    }
+                    },
+                    {
+                        "slug":  "crypto-fantasy-league-(cfl)",
+                        "name":  "Crypto Fantasy League (CFL)",
+                        "oneLiner":  "A fantasy sports-style PvP game where players draft token portfolios and compete based on real-time market performance.",
+                        "similarity":  0.03523076923076923,
+                        "hackathon":  {
+                                          "name":  "Breakout",
+                                          "slug":  "breakout",
+                                          "startDate":  "2025-04-14"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Consumer Apps",
+                                           "key":  "breakout/consumer-apps"
+                                       },
+                                       {
+                                           "name":  "Gaming",
+                                           "key":  "breakout/gaming"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/Nava-Labs/cfl-app",
+                                      "demo":  null,
+                                      "presentation":  "https://youtu.be/pEkyw8qnAe8",
+                                      "technicalDemo":  "https://youtu.be/lZ8KfAImUOQ",
+                                      "twitter":  "https://twitter.com/cfldotfun",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/crypto-fantasy-league-(cfl)"
+                                  },
+                        "evidence":  [
+                                         "Fantasy Sports for Crypto Tokens where you draft",
+                                         "A fantasy sports-style PvP game where players draft token portfolios and compete based on real-time market performance."
+                                     ],
+                        "prize":  {
+                                      "type":  "TRACK_PRIZE",
+                                      "name":  "1st Place - Gaming",
+                                      "placement":  1,
+                                      "amount":  25000,
+                                      "trackName":  "Gaming"
+                                  },
+                        "accelerator":  {
+                                            "companySlug":  "crypto-fantasy-league-(cfl)",
+                                            "companyName":  "Crypto Fantasy League (CFL)",
+                                            "batchKey":  "accelerator/c3",
+                                            "batchName":  "C3"
+                                        },
+                        "metrics":  {
+                                        "updatesCount":  3
+                                    },
+                        "team":  {
+                                     "count":  7
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "lack of social trading games",
+                                                         "complex market engagement",
+                                                         "static portfolio tracking"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "fantasy sports mechanics",
+                                                          "token drafting",
+                                                          "ephemeral gaming sessions",
+                                                          "mobile-native application"
+                                                      ],
+                                     "primitives":  [
+                                                        "gaming",
+                                                        "oracle",
+                                                        "on-chain state",
+                                                        "token"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "magicblock",
+                                                       "anchor",
+                                                       "rust",
+                                                       "react native"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "crypto traders",
+                                                         "casual gamers",
+                                                         "fantasy sports enthusiasts",
+                                                         "mobile users"
+                                                     ]
+                                 },
+                        "crowdedness":  163,
+                        "cluster":  {
+                                        "key":  "v1-c6",
+                                        "label":  "Gamified Crypto Trading and Competition"
+                                    }
+                    }
+                ],
+    "filtersApplied":  {
+                           "filters":  {
+                                           "acceleratorOnly":  true
+                                       }
+                       },
+    "totalFound":  11,
+    "hasMore":  true
+}

@@ -1,0 +1,82 @@
+{
+    "slug":  "hivehub",
+    "name":  "HiveHub",
+    "description":  "HiveHub is a decentralized freelance marketplace built on the Solana blockchain. It provides a platform for freelancers and clients to connect and collaborate on projects without intermediaries. Smart contracts are utilized to facilitate escrow services, dispute resolution, and payment settlements, ensuring fair and transparent transactions. Additionally, DAO governance enables community-driven decision-making and resource allocation within the platform.",
+    "oneLiner":  "Decentralized freelance marketplace on Solana with smart contract escrow and DAO governance.",
+    "hackathon":  {
+                      "name":  "Renaissance",
+                      "slug":  "renaissance",
+                      "startDate":  "2024-03-04"
+                  },
+    "tracks":  [
+                   {
+                       "name":  "DAOs \u0026 Communities",
+                       "key":  "renaissance/daos--communities"
+                   },
+                   {
+                       "name":  "Consumer Apps",
+                       "key":  "renaissance/consumer-apps"
+                   }
+               ],
+    "links":  {
+                  "github":  "https://github.com/Jonas-Keller-Jonas/HiveHub",
+                  "demo":  null,
+                  "presentation":  "https://drive.google.com/file/d/1PZAI-Ib_aW7QSOWG51SAtYJ4Zp7UR_9k/view",
+                  "technicalDemo":  null,
+                  "twitter":  null,
+                  "colosseum":  "https://arena.colosseum.org/projects/explore/hivehub"
+              },
+    "team":  {
+                 "count":  1,
+                 "members":  [
+                                 {
+                                     "displayName":  "Jonas Keller",
+                                     "username":  "KellerJ",
+                                     "githubHandle":  null,
+                                     "twitterHandle":  null
+                                 }
+                             ]
+             },
+    "isWinner":  false,
+    "accelerator":  null,
+    "createdAt":  "2024-04-05T04:06:53.062Z",
+    "tags":  {
+                 "problemTags":  [
+                                     "high intermediary fees",
+                                     "lack of transparency in freelance platforms",
+                                     "centralized dispute resolution",
+                                     "payment delays"
+                                 ],
+                 "solutionTags":  [
+                                      "smart contract escrow",
+                                      "decentralized governance",
+                                      "p2p collaboration",
+                                      "on-chain payment settlement"
+                                  ],
+                 "primitives":  [
+                                    "escrow",
+                                    "dao",
+                                    "smart-contracts",
+                                    "governance-token"
+                                ],
+                 "techStack":  [
+                                   "solana",
+                                   "rust",
+                                   "anchor"
+                               ],
+                 "targetUsers":  [
+                                     "freelancers",
+                                     "clients",
+                                     "gig workers",
+                                     "dao members"
+                                 ]
+             },
+    "cluster":  {
+                    "key":  "v1-c15",
+                    "label":  "Decentralized Freelance Marketplaces"
+                },
+    "metrics":  {
+                    "updatesCount":  0
+                },
+    "prize":  null
+}

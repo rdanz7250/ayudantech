@@ -1,0 +1,851 @@
+{
+    "results":  [
+                    {
+                        "slug":  "store.fun-(e-commerce-marketplace-on-solana)",
+                        "name":  "store.fun (e-commerce marketplace on solana)",
+                        "oneLiner":  "On-chain e-commerce marketplace on Solana featuring instant wallet-based shopping and token-gated storefronts.",
+                        "similarity":  0.07922699013086387,
+                        "hackathon":  {
+                                          "name":  "Breakout",
+                                          "slug":  "breakout",
+                                          "startDate":  "2025-04-14"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Consumer Apps",
+                                           "key":  "breakout/consumer-apps"
+                                       },
+                                       {
+                                           "name":  "DePIN",
+                                           "key":  "breakout/depin"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/bigkatzo/sb1-ckxmr4rf",
+                                      "demo":  null,
+                                      "presentation":  "https://www.loom.com/share/97c5084b388142a2a600306e9be631d9?sid=81ec4b86-4ed1-4ee9-bfce-65d676f45c82",
+                                      "technicalDemo":  "https://www.youtube.com/watch?v=xpyAHBH_uDg",
+                                      "twitter":  "https://twitter.com/storedotfun",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/store.fun-(e-commerce-marketplace-on-solana)"
+                                  },
+                        "evidence":  [
+                                         "just connect their wallet, buy, and go. No profiles. No passwords. No friction. store.fun is an e-commerce platform built on solana combining the convenience of traditional shopping, with the speed, safety, fun, and innovation",
+                                         "On-chain e-commerce marketplace on Solana featuring instant wallet-based shopping and token-gated storefronts."
+                                     ],
+                        "prize":  {
+                                      "type":  "HONORABLE_MENTION",
+                                      "name":  "Honorable Mention - Consumer Apps",
+                                      "placement":  null,
+                                      "amount":  5000,
+                                      "trackName":  "Consumer Apps"
+                                  },
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  1
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "high friction e-commerce signups",
+                                                         "complex web3 payments",
+                                                         "lack of native crypto shopping"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "wallet-based authentication",
+                                                          "on-chain commerce",
+                                                          "token-gated access"
+                                                      ],
+                                     "primitives":  [
+                                                        "token-gating",
+                                                        "nft-gating",
+                                                        "payments",
+                                                        "marketplace"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "react"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "crypto-native shoppers",
+                                                         "web3 brands",
+                                                         "nft creators"
+                                                     ]
+                                 },
+                        "crowdedness":  184,
+                        "cluster":  {
+                                        "key":  "v1-c11",
+                                        "label":  "Solana-Based Decentralized E-commerce"
+                                    }
+                    },
+                    {
+                        "slug":  "decal-payments-and-loyalty",
+                        "name":  "Decal - Payments and Loyalty",
+                        "oneLiner":  "Solana-based payments and loyalty platform for crypto POS transactions and token-based brand rewards.",
+                        "similarity":  0.07402777777777778,
+                        "hackathon":  {
+                                          "name":  "Breakout",
+                                          "slug":  "breakout",
+                                          "startDate":  "2025-04-14"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Consumer Apps",
+                                           "key":  "breakout/consumer-apps"
+                                       },
+                                       {
+                                           "name":  "Stablecoins",
+                                           "key":  "breakout/stablecoins"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/nickfrosty/decal-web",
+                                      "demo":  null,
+                                      "presentation":  "https://youtu.be/NdY9ZV5cVOM",
+                                      "technicalDemo":  "https://youtu.be/NdY9ZV5cVOM",
+                                      "twitter":  "https://twitter.com/useDecal",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/decal-payments-and-loyalty"
+                                  },
+                        "evidence":  [
+                                         "Decal is a payments and digital loyalty platform, built on the Solana blockchain. Merchants can easily accept crypto payments at the point-of-sale. Brands can create digital loyalty programs utilizing Token Extension tokens, without",
+                                         "Solana-based payments and loyalty platform for crypto POS transactions and token-based brand rewards."
+                                     ],
+                        "prize":  {
+                                      "type":  "TRACK_PRIZE",
+                                      "name":  "2nd Place - Stablecoins",
+                                      "placement":  2,
+                                      "amount":  20000,
+                                      "trackName":  "Stablecoins"
+                                  },
+                        "accelerator":  {
+                                            "companySlug":  "decal",
+                                            "companyName":  "Decal",
+                                            "batchKey":  "accelerator/c3",
+                                            "batchName":  "C3"
+                                        },
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  2
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "high payment processing fees",
+                                                         "complex blockchain onboarding",
+                                                         "lack of crypto pos options",
+                                                         "fragmented loyalty programs"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "crypto point-of-sale system",
+                                                          "token extension based rewards",
+                                                          "merchant-friendly onboarding",
+                                                          "digital loyalty platform"
+                                                      ],
+                                     "primitives":  [
+                                                        "payments",
+                                                        "token extensions",
+                                                        "stablecoins",
+                                                        "loyalty tokens"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "token extensions"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "merchants",
+                                                         "retail brands",
+                                                         "crypto consumers"
+                                                     ]
+                                 },
+                        "crowdedness":  123,
+                        "cluster":  {
+                                        "key":  "v1-c28",
+                                        "label":  "Web3 Loyalty and Reward Platforms"
+                                    }
+                    },
+                    {
+                        "slug":  "xcrow",
+                        "name":  "xCrow",
+                        "oneLiner":  "A universal interface and developer tool for simplifying Solana escrow program integration.",
+                        "similarity":  0.059027777777777776,
+                        "hackathon":  {
+                                          "name":  "Renaissance",
+                                          "slug":  "renaissance",
+                                          "startDate":  "2024-03-04"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "DeFi \u0026 Payments",
+                                           "key":  "renaissance/defi--payments"
+                                       },
+                                       {
+                                           "name":  "Infrastructure",
+                                           "key":  "renaissance/infrastructure"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/xcrowdev",
+                                      "demo":  null,
+                                      "presentation":  "https://www.youtube.com/watch?v=2mDwQcHLcHM https://pitch.com/v/xcrowdev-5p63vc",
+                                      "technicalDemo":  null,
+                                      "twitter":  "https://twitter.com/https://twitter.com/xcrow_dev",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/xcrow"
+                                  },
+                        "evidence":  [
+                                         "xCrow is dedicated to accelerating the development process",
+                                         "A universal interface and developer tool for simplifying Solana escrow program integration."
+                                     ],
+                        "prize":  {
+                                      "type":  "TRACK_PRIZE",
+                                      "name":  "3rd Place - Infrastructure",
+                                      "placement":  3,
+                                      "amount":  15000,
+                                      "trackName":  "Infrastructure"
+                                  },
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  3
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "complex escrow integration",
+                                                         "slow development cycles",
+                                                         "fragmented escrow interfaces",
+                                                         "high barrier to entry for secure transactions"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "universal escrow interface",
+                                                          "developer abstraction layer",
+                                                          "standardized escrow interaction",
+                                                          "streamlined integration workflow"
+                                                      ],
+                                     "primitives":  [
+                                                        "escrow",
+                                                        "smart contracts",
+                                                        "payments"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "anchor",
+                                                       "typescript",
+                                                       "rust"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "solana developers",
+                                                         "defi protocol builders",
+                                                         "dapp developers"
+                                                     ]
+                                 },
+                        "crowdedness":  149,
+                        "cluster":  {
+                                        "key":  "v1-c15",
+                                        "label":  "Decentralized Freelance Marketplaces"
+                                    }
+                    },
+                    {
+                        "slug":  "localsolana",
+                        "name":  "LocalSolana",
+                        "oneLiner":  "A decentralized P2P exchange for direct fiat-to-crypto trading from self-custody wallets on Solana.",
+                        "similarity":  0.05650048875855328,
+                        "hackathon":  {
+                                          "name":  "Radar",
+                                          "slug":  "radar",
+                                          "startDate":  "2024-09-02"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "DeFi",
+                                           "key":  "radar/defi"
+                                       },
+                                       {
+                                           "name":  "Payments",
+                                           "key":  "radar/payments"
+                                       },
+                                       {
+                                           "name":  "Consumer",
+                                           "key":  "radar/consumer"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/openpeer/localsolana",
+                                      "demo":  null,
+                                      "presentation":  "https://www.loom.com/share/df2b17b627d4420a9087fd4caac48b2e",
+                                      "technicalDemo":  null,
+                                      "twitter":  "https://twitter.com/https://x.com/LocalSolana",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/localsolana"
+                                  },
+                        "evidence":  [
+                                         "LocalSolana is a decentralized P2P exchange where users can connect with each other and trade between fiat and crypto directly from their self-custody wallets. Like an onchain version of Binance P2P or LocalBitcoins",
+                                         "A decentralized P2P exchange for direct fiat-to-crypto trading from self-custody wallets on Solana."
+                                     ],
+                        "prize":  {
+                                      "type":  "HONORABLE_MENTION",
+                                      "name":  "Honorable Mention - Payments",
+                                      "placement":  null,
+                                      "amount":  null,
+                                      "trackName":  "Payments"
+                                  },
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  3
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "fiat-to-crypto barriers",
+                                                         "centralized exchange risk",
+                                                         "lack of onramps in emerging markets",
+                                                         "custodial risk"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "p2p marketplace",
+                                                          "on-chain escrow",
+                                                          "self-custody onramp",
+                                                          "fiat-crypto bridge"
+                                                      ],
+                                     "primitives":  [
+                                                        "escrow",
+                                                        "p2p",
+                                                        "non-custodial",
+                                                        "payments"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "rust",
+                                                       "react"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "crypto users in emerging markets",
+                                                         "p2p traders",
+                                                         "unbanked populations",
+                                                         "dapp developers"
+                                                     ]
+                                 },
+                        "crowdedness":  202,
+                        "cluster":  {
+                                        "key":  "v1-c16",
+                                        "label":  "Stablecoin Payment Rails and Infrastructure"
+                                    }
+                    },
+                    {
+                        "slug":  "detask:-on-chain-work-on-solana",
+                        "name":  "DeTask: On Chain Work on Solana",
+                        "oneLiner":  "AI-powered product development platform on Solana that decomposes ideas into tasks for AI agents and human workers.",
+                        "similarity":  0.053571428571428575,
+                        "hackathon":  {
+                                          "name":  "Renaissance",
+                                          "slug":  "renaissance",
+                                          "startDate":  "2024-03-04"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "DeFi \u0026 Payments",
+                                           "key":  "renaissance/defi--payments"
+                                       },
+                                       {
+                                           "name":  "DAOs \u0026 Communities",
+                                           "key":  "renaissance/daos--communities"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/zaphod0x/colosseum-frontend",
+                                      "demo":  null,
+                                      "presentation":  "https://drive.google.com/file/d/1lAs2U9il7rWv9I_VGvDEwWSUY6SEkrFW/view?usp=sharing, https://twitter.com/detask_ai",
+                                      "technicalDemo":  null,
+                                      "twitter":  "https://twitter.com/https://twitter.com/detask_ai",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/detask:-on-chain-work-on-solana"
+                                  },
+                        "evidence":  [
+                                         "Detask: AI-enabled product development platform on Solana",
+                                         "AI-powered product development platform on Solana that decomposes ideas into tasks for AI agents and human workers."
+                                     ],
+                        "prize":  {
+                                      "type":  "TRACK_PRIZE",
+                                      "name":  "1st Place - DAOs \u0026 Communities",
+                                      "placement":  1,
+                                      "amount":  30000,
+                                      "trackName":  "DAOs \u0026 Communities"
+                                  },
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  1
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "inefficient freelancing platforms",
+                                                         "skill-demand mismatch",
+                                                         "high management overhead",
+                                                         "lack of verifiable reputation"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "ai-driven task decomposition",
+                                                          "on-chain work management",
+                                                          "soft labeling",
+                                                          "provable execution",
+                                                          "chat-based interface"
+                                                      ],
+                                     "primitives":  [
+                                                        "dao",
+                                                        "escrow",
+                                                        "reputation-system",
+                                                        "ai-agents",
+                                                        "token-gating"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "ai",
+                                                       "llm",
+                                                       "rust",
+                                                       "react"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "dao operators",
+                                                         "entrepreneurs",
+                                                         "freelancers",
+                                                         "ai developers",
+                                                         "product managers"
+                                                     ]
+                                 },
+                        "crowdedness":  325,
+                        "cluster":  {
+                                        "key":  "v1-c14",
+                                        "label":  "Solana AI Agent Infrastructure"
+                                    }
+                    },
+                    {
+                        "slug":  "avici",
+                        "name":  "Avici ",
+                        "oneLiner":  "A self-custodial, mobile-first P2P decentralized exchange designed for users in emerging markets.",
+                        "similarity":  0.05144747725392887,
+                        "hackathon":  {
+                                          "name":  "Renaissance",
+                                          "slug":  "renaissance",
+                                          "startDate":  "2024-03-04"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "DeFi \u0026 Payments",
+                                           "key":  "renaissance/defi--payments"
+                                       },
+                                       {
+                                           "name":  "Consumer Apps",
+                                           "key":  "renaissance/consumer-apps"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://avici.gitbook.io/avici-labs/",
+                                      "demo":  null,
+                                      "presentation":  "https://www.loom.com/share/3d177a127c0649f59620ff1b74bb9e5a?sid=7bb09508-e772-439c-b5a7-abcb0d9f32b1",
+                                      "technicalDemo":  null,
+                                      "twitter":  "https://twitter.com/https://twitter.com/aviciClub",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/avici"
+                                  },
+                        "evidence":  [
+                                         "A self-custodial, P2P , mobile first DEX for",
+                                         "A self-custodial, mobile-first P2P decentralized exchange designed for users in emerging markets."
+                                     ],
+                        "prize":  {
+                                      "type":  "HONORABLE_MENTION",
+                                      "name":  "Honorable Mention - DeFi \u0026 Payments",
+                                      "placement":  null,
+                                      "amount":  null,
+                                      "trackName":  "DeFi \u0026 Payments"
+                                  },
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  2
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "lack of access to global markets",
+                                                         "high fees for cross-border payments",
+                                                         "centralized exchange risks",
+                                                         "poor mobile ux in defi"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "p2p trading engine",
+                                                          "mobile-first interface",
+                                                          "non-custodial wallet integration",
+                                                          "localized payment rails"
+                                                      ],
+                                     "primitives":  [
+                                                        "dex",
+                                                        "p2p",
+                                                        "self-custody",
+                                                        "escrow"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "react native",
+                                                       "rust"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "emerging market users",
+                                                         "p2p traders",
+                                                         "unbanked populations",
+                                                         "mobile-first crypto users"
+                                                     ]
+                                 },
+                        "crowdedness":  223,
+                        "cluster":  {
+                                        "key":  "v1-c26",
+                                        "label":  "Simplified Solana Payment Solutions"
+                                    }
+                    },
+                    {
+                        "slug":  "lockbox",
+                        "name":  "Lockbox",
+                        "oneLiner":  "A decentralized password manager storing encrypted data on Solana for trustless, permanent access.",
+                        "similarity":  0.04127659574468085,
+                        "hackathon":  {
+                                          "name":  "Cypherpunk",
+                                          "slug":  "cypherpunk",
+                                          "startDate":  "2025-09-25"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Consumer Apps",
+                                           "key":  "cypherpunk/consumer-apps"
+                                       },
+                                       {
+                                           "name":  "Infrastructure",
+                                           "key":  "cypherpunk/infrastructure"
+                                       },
+                                       {
+                                           "name":  "Undefined",
+                                           "key":  "cypherpunk/undefined"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/hackingbutlegal/solana-lockbox",
+                                      "demo":  null,
+                                      "presentation":  "https://www.loom.com/share/07384183e2334c879e64ffe8598f2480",
+                                      "technicalDemo":  "https://www.loom.com/share/565f27d872b1469aa68a01d1988e2b50",
+                                      "twitter":  "https://twitter.com/0xbanana",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/lockbox"
+                                  },
+                        "evidence":  [
+                                         "The password manager you can\u0027t lose. That",
+                                         "A decentralized password manager storing encrypted data on Solana for trustless, permanent access."
+                                     ],
+                        "prize":  {
+                                      "type":  "HONORABLE_MENTION",
+                                      "name":  "Honorable Mention - Undefined",
+                                      "placement":  null,
+                                      "amount":  null,
+                                      "trackName":  "Undefined"
+                                  },
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  2
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "centralized storage risks",
+                                                         "subscription fatigue",
+                                                         "local vault loss",
+                                                         "data sovereignty"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "decentralized storage",
+                                                          "on-chain encryption",
+                                                          "one-time payment",
+                                                          "blockchain recovery"
+                                                      ],
+                                     "primitives":  [
+                                                        "encryption",
+                                                        "on-chain storage",
+                                                        "smart contracts"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "rust"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "privacy-conscious users",
+                                                         "crypto enthusiasts",
+                                                         "security-focused individuals"
+                                                     ]
+                                 },
+                        "crowdedness":  260,
+                        "cluster":  {
+                                        "key":  "v1-c13",
+                                        "label":  "Solana Privacy and Identity Management"
+                                    }
+                    },
+                    {
+                        "slug":  "deplay-1",
+                        "name":  "deplay",
+                        "oneLiner":  "A decentralized music streaming platform on Solana with pay-as-you-listen and share-to-earn mechanics.",
+                        "similarity":  0.04120082815734989,
+                        "hackathon":  {
+                                          "name":  "Breakout",
+                                          "slug":  "breakout",
+                                          "startDate":  "2025-04-14"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Consumer Apps",
+                                           "key":  "breakout/consumer-apps"
+                                       },
+                                       {
+                                           "name":  "DeFi",
+                                           "key":  "breakout/defi"
+                                       },
+                                       {
+                                           "name":  "Stablecoins",
+                                           "key":  "breakout/stablecoins"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/serjkorj/deplay-9799e304",
+                                      "demo":  null,
+                                      "presentation":  "https://vimeo.com/1085018165",
+                                      "technicalDemo":  "https://vimeo.com/1085014835",
+                                      "twitter":  "https://twitter.com/deplaydotfun",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/deplay-1"
+                                  },
+                        "evidence":  [
+                                         "Spotify on Solana — turning every listener into a",
+                                         "A decentralized music streaming platform on Solana with pay-as-you-listen and share-to-earn mechanics."
+                                     ],
+                        "prize":  {
+                                      "type":  "HONORABLE_MENTION",
+                                      "name":  "Honorable Mention - Consumer Apps",
+                                      "placement":  null,
+                                      "amount":  5000,
+                                      "trackName":  "Consumer Apps"
+                                  },
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  1
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "high platform fees for artists",
+                                                         "lack of listener rewards",
+                                                         "opaque royalty distribution",
+                                                         "centralized music control"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "micropayments for streaming",
+                                                          "social sharing rewards",
+                                                          "decentralized content delivery",
+                                                          "direct-to-fan monetization"
+                                                      ],
+                                     "primitives":  [
+                                                        "micropayments",
+                                                        "stablecoins",
+                                                        "nfts",
+                                                        "token-incentives"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "solana mobile stack",
+                                                       "react",
+                                                       "rust"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "music listeners",
+                                                         "independent artists",
+                                                         "crypto-native consumers",
+                                                         "mobile users"
+                                                     ]
+                                 },
+                        "crowdedness":  192,
+                        "cluster":  {
+                                        "key":  "v1-c12",
+                                        "label":  "Blockchain Music and Royalty Platforms"
+                                    }
+                    },
+                    {
+                        "slug":  "solana-gives",
+                        "name":  "Solana Gives",
+                        "oneLiner":  "A Web3 Donor Advised Fund on Solana providing instant tax receipts and USDC-based charitable giving.",
+                        "similarity":  0.045454545454545456,
+                        "hackathon":  {
+                                          "name":  "Radar",
+                                          "slug":  "radar",
+                                          "startDate":  "2024-09-02"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "DeFi",
+                                           "key":  "radar/defi"
+                                       },
+                                       {
+                                           "name":  "Payments",
+                                           "key":  "radar/payments"
+                                       },
+                                       {
+                                           "name":  "Consumer",
+                                           "key":  "radar/consumer"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/Jmclean88/solana-gives-frontend",
+                                      "demo":  null,
+                                      "presentation":  "https://www.loom.com/share/74f3919baeb844ec878b84094ea79816?sid=1b26911f-266e-4ebb-9e72-1c2b1b86de9e",
+                                      "technicalDemo":  null,
+                                      "twitter":  null,
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/solana-gives"
+                                  },
+                        "evidence":  [
+                                         "A Donor Advised Fund for Web 3. Solana",
+                                         "A Web3 Donor Advised Fund on Solana providing instant tax receipts and USDC-based charitable giving."
+                                     ],
+                        "prize":  {
+                                      "type":  "HONORABLE_MENTION",
+                                      "name":  "Honorable Mention - DeFi",
+                                      "placement":  null,
+                                      "amount":  null,
+                                      "trackName":  "DeFi"
+                                  },
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  1
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "complex crypto tax compliance",
+                                                         "inefficient charitable giving",
+                                                         "lack of donation transparency"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "automated tax receipting",
+                                                          "on-chain fund management",
+                                                          "stablecoin payments"
+                                                      ],
+                                     "primitives":  [
+                                                        "payments",
+                                                        "stablecoin",
+                                                        "smart-contracts"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "anchor",
+                                                       "rust"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "crypto donors",
+                                                         "non-profit organizations",
+                                                         "tax-conscious investors"
+                                                     ]
+                                 },
+                        "crowdedness":  111,
+                        "cluster":  {
+                                        "key":  "v1-c4",
+                                        "label":  "Solana-Based Charitable Fundraising"
+                                    }
+                    },
+                    {
+                        "slug":  "k3n",
+                        "name":  "K3N",
+                        "oneLiner":  "A marketplace connecting Web3 projects with KOLs and marketing service providers using data-driven metrics.",
+                        "similarity":  0.04302702702702703,
+                        "hackathon":  {
+                                          "name":  "Renaissance",
+                                          "slug":  "renaissance",
+                                          "startDate":  "2024-03-04"
+                                      },
+                        "tracks":  [
+                                       {
+                                           "name":  "Consumer Apps",
+                                           "key":  "renaissance/consumer-apps"
+                                       }
+                                   ],
+                        "links":  {
+                                      "github":  "https://github.com/orgs/k3n-socialfi/repositories",
+                                      "demo":  null,
+                                      "presentation":  "https://youtu.be/dAXnVdnYV-Y",
+                                      "technicalDemo":  null,
+                                      "twitter":  "https://twitter.com/https://twitter.com/k3nxyz",
+                                      "colosseum":  "https://arena.colosseum.org/projects/explore/k3n"
+                                  },
+                        "evidence":  [
+                                         "K3N is a marketplace for digital marketing services",
+                                         "A marketplace connecting Web3 projects with KOLs and marketing service providers using data-driven metrics."
+                                     ],
+                        "prize":  {
+                                      "type":  "HONORABLE_MENTION",
+                                      "name":  "Honorable Mention - Consumer Apps",
+                                      "placement":  null,
+                                      "amount":  null,
+                                      "trackName":  "Consumer Apps"
+                                  },
+                        "accelerator":  null,
+                        "metrics":  {
+                                        "updatesCount":  0
+                                    },
+                        "team":  {
+                                     "count":  3
+                                 },
+                        "tags":  {
+                                     "problemTags":  [
+                                                         "inefficient kol discovery",
+                                                         "lack of marketing transparency",
+                                                         "high marketing costs",
+                                                         "unreliable service providers",
+                                                         "difficult partner vetting"
+                                                     ],
+                                     "solutionTags":  [
+                                                          "marketing marketplace",
+                                                          "reputation scoring system",
+                                                          "partner discovery engine",
+                                                          "escrow-based payments",
+                                                          "data-driven kol analytics"
+                                                      ],
+                                     "primitives":  [
+                                                        "marketplace",
+                                                        "reputation system",
+                                                        "escrow"
+                                                    ],
+                                     "techStack":  [
+                                                       "solana",
+                                                       "react",
+                                                       "rust"
+                                                   ],
+                                     "targetUsers":  [
+                                                         "web3 projects",
+                                                         "kols",
+                                                         "marketing agencies",
+                                                         "influencers"
+                                                     ]
+                                 },
+                        "crowdedness":  120,
+                        "cluster":  {
+                                        "key":  "v1-c27",
+                                        "label":  "Social Media Incentive Platforms"
+                                    }
+                    }
+                ],
+    "filtersApplied":  {
+                           "filters":  {
+                                           "winnersOnly":  true
+                                       }
+                       },
+    "totalFound":  11,
+    "hasMore":  true
+}
