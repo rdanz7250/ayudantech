@@ -52,8 +52,6 @@ export function HireModal({ open, onOpenChange, professional }: HireModalProps) 
   } as const
 
   const createOnrampSession = async () => {
-    // Multi-onramp ready: backend session endpoint soporta estrategia con varios proveedores
-    // (Stripe/MoonPay/P2P Gateway) sin cambiar el flujo principal de escrow.
     const response = await fetch("/api/onramp/session", {
       method: "POST",
       headers: {

@@ -192,25 +192,7 @@ const toFriendlyError = (error: unknown) => {
   return "Hubo un pequeno problema, intenta de nuevo."
 }
 
-const logSimulationError = (context: string, error: unknown) => {
-  const errorWithLogs = error as {
-    message?: string
-    logs?: string[]
-    transactionLogs?: string[]
-    simulationResponse?: {
-      logs?: string[]
-    }
-  }
-  const logs =
-    errorWithLogs.logs ??
-    errorWithLogs.transactionLogs ??
-    errorWithLogs.simulationResponse?.logs ??
-    []
-  console.error(`[Ayudantech] ${context}`, {
-    message: errorWithLogs.message ?? String(error),
-    logs,
-  })
-}
+const logSimulationError = (_context: string, _error: unknown) => {}
 
 const toUserTypeEnum = (userType: UserType) => {
   if (userType === "tecnico") return { tecnico: {} as Record<string, never> }

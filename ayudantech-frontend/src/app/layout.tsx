@@ -1,7 +1,5 @@
 import type { Metadata } from 'next'
 import { Geist, Geist_Mono } from 'next/font/google'
-// Comentado para evitar errores si no está instalado:
-// import { Analytics } from '@vercel/analytics/next' 
 import './globals.css'
 import { SolanaProvider } from '@/components/solana-provider'
 import { Toaster } from '@/components/ui/toaster'
@@ -19,7 +17,6 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: 'Ayudantech - Plataforma de Servicios Profesionales',
   description: 'Conecta con profesionales verificados on-chain. Pagos protegidos por Smart Contract.',
-  generator: 'v0.app',
   icons: {
     icon: [
       {
@@ -54,7 +51,6 @@ export default function RootLayout({
           {children}
           <Toaster />
         </SolanaProvider>
-        {/* <Analytics /> */}
       </body>
     </html>
   )

@@ -1,4 +1,15 @@
 {
+  "name": "ayudantech-core",
+  "version": "0.1.0",
+  "private": true,
+  "author": "Ayudantech",
+  "scripts": {
+    "dev": "npm run dev --prefix ayudantech-frontend",
+    "dev:webpack": "npm run dev:webpack --prefix ayudantech-frontend",
+    "build": "npm run build --prefix ayudantech-frontend",
+    "start": "npm run start --prefix ayudantech-frontend",
+    "lint": "npm run lint --prefix ayudantech-frontend"
+  },
   "dependencies": {
     "@coral-xyz/anchor": "^0.32.1",
     "@solana/wallet-adapter-base": "^0.9.27",

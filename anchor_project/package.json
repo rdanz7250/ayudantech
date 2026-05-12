@@ -1,4 +1,6 @@
 {
+  "name": "ayudantech-anchor-workspace",
+  "author": "Ayudantech",
   "license": "ISC",
   "scripts": {
     "lint:fix": "prettier */*.js \"*/**/*{.js,.ts}\" -w",

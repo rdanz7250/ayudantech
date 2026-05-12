@@ -14,9 +14,9 @@ import { Label } from "@/components/ui/label"
 import { useAuthWallet } from "@/hooks/use-auth-wallet"
 import { UserType, useAyudantech } from "@/hooks/use-ayudantech"
 import { useToast } from "@/hooks/use-toast"
+import { hasPrivyAppId } from "@/lib/privy-app-id"
 
 export default function Home() {
-  const hasPrivyAppId = Boolean(process.env.NEXT_PUBLIC_PRIVY_APP_ID)
   const { connected, ready, authenticated, loginWithGoogle, googleProfile, walletAddress } = useAuthWallet()
   const { createOrUpdateProfile, getMyProfile, contractReady } = useAyudantech()
   const { toast } = useToast()
@@ -36,7 +36,6 @@ export default function Home() {
   useEffect(() => {
     if (!connected) {
       if (authenticated) {
-        // Privy already authenticated; wait for wallet/program sync instead of bouncing to login UI.
         setIsLoadingProfile(true)
         return
       }
@@ -46,7 +45,6 @@ export default function Home() {
       return
     }
     if (!contractReady) {
-      // Wait for provider/program before hitting the contract.
       setIsLoadingProfile(true)
       return
     }
@@ -56,7 +54,6 @@ export default function Home() {
       try {
         const profile = await getMyProfile()
         if (!profile) {
-          // Equivalent to setShowRegister(true): force onboarding for authenticated users without profile.
           setNeedsOnboarding(true)
           setProfileForm((prev) => ({
             ...prev,

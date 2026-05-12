@@ -76,7 +76,6 @@ export function ProfessionalsList({ query }: ProfessionalsListProps) {
             publicKey: profile.user.toBase58(),
             excellenceCoefficient: 90,
             reviewCount: Number(profile.serviciosCompletados.toString()),
-            // Kept for compatibility with existing card/hire modal props.
             hourlyRateUSDC: Number(profile.tarifa.toString()),
             isVerified: true,
             location: "On-chain",

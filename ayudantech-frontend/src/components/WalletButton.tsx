@@ -2,10 +2,10 @@
 
 import { Button } from "@/components/ui/button"
 import { useAuthWallet } from "@/hooks/use-auth-wallet"
+import { hasPrivyAppId } from "@/lib/privy-app-id"
 
 export function WalletButton() {
   const { connected, ready, loginWithGoogle, logout } = useAuthWallet()
-  const hasPrivyAppId = Boolean(process.env.NEXT_PUBLIC_PRIVY_APP_ID)
 
   if (!ready) {
     return (

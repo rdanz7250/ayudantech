@@ -37,7 +37,6 @@ function Calendar({
         ...defaultClassNames,
         months: cn('flex gap-4 flex-col md:flex-row relative', defaultClassNames.months),
         nav: cn('flex items-center gap-1 w-full absolute top-0 inset-x-0 justify-between', defaultClassNames.nav),
-        // ... (resto de clases de mapeo según el archivo original)
       }}
       components={{
         Chevron: ({ orientation }) => orientation === 'left' ? <ChevronLeftIcon /> : <ChevronRightIcon />,

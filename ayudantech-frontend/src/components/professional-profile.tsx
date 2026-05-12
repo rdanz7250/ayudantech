@@ -54,7 +54,7 @@ const reviews = [
     rating: 5,
     comment: "Excelente trabajo en la configuracion de nuestra red. Muy profesional y puntual.",
     date: "Hace 2 dias",
-    txHash: "0x7f9a...3e4a", // On-chain verifiable transaction
+    txHash: "N/A",
   },
   {
     id: "2",
@@ -62,7 +62,7 @@ const reviews = [
     rating: 5,
     comment: "Instalo nuestro sistema de seguridad perfectamente. Lo recomiendo ampliamente.",
     date: "Hace 1 semana",
-    txHash: "0x8b2c...9f1d",
+    txHash: "N/A",
   },
 ]
 
@@ -111,7 +111,7 @@ export function ProfessionalProfile({
 
             <div className="mt-6 grid grid-cols-3 gap-4">
               <div className="rounded-xl bg-secondary/50 p-4 text-center">
-                <p className="text-2xl font-bold text-foreground">{professional.completedJobs || 47}</p>
+                <p className="text-2xl font-bold text-foreground">{professional.completedJobs ?? 0}</p>
                 <p className="text-xs text-muted-foreground">Completados</p>
               </div>
               <div className="rounded-xl bg-secondary/50 p-4 text-center">

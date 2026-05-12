@@ -4,6 +4,7 @@ import { useMemo } from "react"
 import { usePrivy } from "@privy-io/react-auth"
 import { useWallets } from "@privy-io/react-auth/solana"
 import { PublicKey, Transaction, VersionedTransaction } from "@solana/web3.js"
+import { hasPrivyAppId } from "@/lib/privy-app-id"
 
 const DEVNET_CHAIN_CAIP = "solana:devnet"
 
@@ -22,7 +23,6 @@ const extractGoogleProfile = (user: unknown) => {
 }
 
 export function useAuthWallet() {
-  const hasPrivyAppId = Boolean(process.env.NEXT_PUBLIC_PRIVY_APP_ID)
   let privyValues:
     | {
         ready: boolean

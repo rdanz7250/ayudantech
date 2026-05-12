@@ -11,7 +11,6 @@ export const getProgram = (connection: Connection, wallet: Wallet) => {
     anchor.AnchorProvider.defaultOptions()
   );
   
-  // Inicializamos el programa con tu IDL y el Program ID real
   return new Program(idl as Idl, provider);
 };
 
